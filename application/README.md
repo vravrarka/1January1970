@@ -47,7 +47,7 @@ flowchart LR
 
 ## Запуск
 
-**Требования:** Docker Desktop или Docker Engine с Compose v2 или новее. Порты 8080 и 8443 на хосте должны быть свободны.
+**Требования:** Docker Desktop или Docker Engine с Compose v2 или новее. Для запуска через Docker локальный .NET SDK не нужен. Порты 8080 и 8443 на хосте должны быть свободны.
 
 ```bash
 cd application
@@ -92,8 +92,18 @@ docker compose cp gateway:/https/gateway.crt ./gateway.crt
 
 ## Автоматические проверки
 
-Для длительной поддержки и одинаковой сборки локально и в CI выбрана .NET 10 LTS.
-Из каталога `application` используется SDK 10.0.405 (`global.json`).
+Для локальной сборки подходит стабильный SDK .NET 10.0 от 10.0.100.
+В каталоге `application` файл `global.json` выбирает самый новый доступный
+стабильный SDK 10.0 (`latestFeature`). В CI изолированно устанавливается
+и проверяется SDK 10.0.405.
+
+Для локального запуска приложения и тестов нужны **Microsoft.NETCore.App и
+Microsoft.AspNetCore.App 10.0.16 или новее в ветке 10.0** из-за
+[CVE-2026-128145](https://github.com/advisories/GHSA-jhxf-6qff-p2jg).
+`global.json` не задаёт версию Runtime. Проверьте обе среды в той же установке
+`dotnet`, где выбран SDK. Если там доступна только 10.0.15 или старше в ветке
+10.0, сначала обновите Runtime или выберите установку с исправлением.
+
 В образах закреплён ASP.NET Core 10.0.16. Для повторной загрузки метаданных
 базовых образов выполните `docker compose build --pull` перед запуском.
 
@@ -103,7 +113,8 @@ docker compose cp gateway:/https/gateway.crt ./gateway.crt
 Скрипты изменяют демонстрационные данные, второй останавливает и запускает Kafka.
 
 ```bash
-dotnet --version                         # 10.0.405
+dotnet --version                         # стабильный SDK 10.0.xxx
+dotnet --list-runtimes                   # проверьте обе среды до запуска тестов
 dotnet restore InventorySystem.sln
 dotnet build InventorySystem.sln -c Release --no-restore
 dotnet test InventorySystem.sln -c Release --no-build
