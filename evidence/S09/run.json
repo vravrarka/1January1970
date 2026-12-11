@@ -1,0 +1,58 @@
+{
+  "checked_commit": "79d10db1bd6a3116f8f9f2217d03614ce7327d29",
+  "dirty": true,
+  "commits": 38,
+  "tips": [
+    "3f70bbe6fbce566fcdb7198c7ca99729fe31475e",
+    "4a97d616f856ee166f07c6981bd1b39a84d3c127",
+    "4bf28a0e4f84047604f5ef1fae255232505ad67d",
+    "5cee3cb1293811afbb7f39f32010e0d2e0e080cb",
+    "66771f9ece7eecde3fcec5be0257f342f72fea59",
+    "6af7e0bbc953c802562a41891aaf0a5aa701f4ab",
+    "79d10db1bd6a3116f8f9f2217d03614ce7327d29",
+    "854695efe46e7c828baedf09d8d4b2c0cf2e82d3",
+    "8574265e05f810b6268053801d923ea262642b71",
+    "dec1b6d0eb4da08b04c6b5c5bf93188804ec1a9d"
+  ],
+  "semgrep": "semgrep/semgrep:1.175.0@sha256:b94b53d02fd4a022f9eac4e2af1380f5c3c4c21400e79d3336bdff1d1db5e796",
+  "gitleaks": "ghcr.io/gitleaks/gitleaks:v8.30.1@sha256:c00b6bd0aeb3071cbcb79009cb16a60dd9e0a7c60e2be9ab65d25e6bc8abbb7f",
+  "rules_sha256": "5383e1094b86ca14d301b04ecaeef02ce6a5b6dbc7c9cf91a16a4910d4b5c012",
+  "script_sha256": "94727731c952d8ad3747e84e443f3ca0a6c3ce7779e28ba344f21a40ee9793aa",
+  "changed": {
+    ".github/workflows/ci.yml": "a837536898ecb02cb5c975b69a133e74e14e5598fa8c20787667125ce6d4f47e",
+    "CONTRIBUTIONS.md": "771ce7160f33ae9779bcf716912c2adffcae1ccdf707443bf18c3e8c290bbaf4",
+    "PROJECT.md": "d6445e0b42c5a21ea8ed7713a90381890a867f0311fdcaefcb104470f64ea6a5",
+    "application/README.md": "aa64277b8e36ad91c2038687575626a077fbd2072f9204252dbb8ed4ac2ea1a2",
+    "findings-register.md": "eb4750bf508b366731ab0a6cc2f0b103336d2d6010cbe68b7d88c640087191b7",
+    "security/scan.py": "94727731c952d8ad3747e84e443f3ca0a6c3ce7779e28ba344f21a40ee9793aa",
+    "security/semgrep.yml": "5383e1094b86ca14d301b04ecaeef02ce6a5b6dbc7c9cf91a16a4910d4b5c012"
+  },
+  "without_added_lines": [
+    "768cb292ab0560d94f26a936f43d2227da064a0f",
+    "fc8edd279f8af422fe184413d56b0fe0d8dc6247"
+  ],
+  "semgrep_exit": 0,
+  "files": 38,
+  "signals": 4,
+  "gitleaks_version": "v8.30.1",
+  "dir": {
+    "exit": 10,
+    "signals": 1
+  },
+  "commits_scanned": 36,
+  "git": {
+    "exit": 10,
+    "signals": 1
+  },
+  "previous_report_inputs": {
+    "evidence/S09/gitleaks-dir.json": "09c1f43c29057b780cbe8e456eb68dca3c0e96f0860b4f97d9c9bb59833a69af",
+    "evidence/S09/gitleaks-git.json": "8a0fdbbe19fecf4351658a0f49dd787e235d257fcc2f092b45eae06b01bed002",
+    "evidence/S09/run.json": "34edd045f016fe95646ecb0533771d0db9372a06d59248ed911774f4b382042a",
+    "evidence/S09/semgrep.json": "e88c6e960d53b0e15a40c494578310ef012c4b65a0b86cb35097750a54080a1b"
+  },
+  "published_reports_sha256": {
+    "semgrep.json": "36efe9531f9eb9d6132ad6c46c288efbd36f81cfc5d308d1f872ba83b222d96e",
+    "gitleaks-git.json": "8a0fdbbe19fecf4351658a0f49dd787e235d257fcc2f092b45eae06b01bed002",
+    "gitleaks-dir.json": "09c1f43c29057b780cbe8e456eb68dca3c0e96f0860b4f97d9c9bb59833a69af"
+  }
+}

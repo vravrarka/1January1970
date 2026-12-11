@@ -10,6 +10,7 @@
 | Модель угроз | Подготовлен threat-model.md: описаны угрозы T-*, их приоритеты, граница доверия и связанные требования безопасности | [threat-model.md](./threat-model.md); [PR](https://github.com/vravrarka/1January1970/commit/854695efe46e7c828baedf09d8d4b2c0cf2e82d3) |
 | S08. Сборка и тесты | Подготовлена сборка на .NET 10 LTS, закреплена исправленная версия Microsoft.Bcl.Cryptography 10.0.16. Локально выполнены 31 из 31 тестов. Подготовлен workflow с SHA и отчётом TRX. | [SDK](application/global.json), [зависимости](application/src/Inventory.Shared/Inventory.Shared.csproj), [CI](.github/workflows/ci.yml), [команды](application/README.md#автоматические-проверки) |
 | S08. Стенд и проверки SR-09, SR-03 | Исправлен первый запуск PostgreSQL, проверены четыре подключения. Для чужой заявки проверены причина отказа и отсутствие идентификаторов в ответе. Подтверждена доставка события после восстановления Kafka. | [PostgreSQL](application/infra/postgres/Dockerfile), [сценарий](application/scripts/smoke-test.sh), [результаты](evidence/S08.md) |
+| S09. Автоматизированные проверки | Адаптированы правила Semgrep к EF Core и маршрутам API. Проверены текущие файлы и история Gitleaks, сопоставлен охват с Git, разобраны F-01–F-04. | [Запуск](security/scan.py), [реестр](findings-register.md), [отчёты](evidence/S09/) |
 
 ## M2
 
