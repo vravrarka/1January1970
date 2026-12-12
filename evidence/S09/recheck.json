@@ -1,0 +1,55 @@
+{
+  "checked_commit": "04a50cc1f8665a074c010174f6dbed6005fdbd24",
+  "dirty": true,
+  "commits": 40,
+  "tips": [
+    "04a50cc1f8665a074c010174f6dbed6005fdbd24",
+    "3f70bbe6fbce566fcdb7198c7ca99729fe31475e",
+    "4a97d616f856ee166f07c6981bd1b39a84d3c127",
+    "4bf28a0e4f84047604f5ef1fae255232505ad67d",
+    "5cee3cb1293811afbb7f39f32010e0d2e0e080cb",
+    "66771f9ece7eecde3fcec5be0257f342f72fea59",
+    "6af7e0bbc953c802562a41891aaf0a5aa701f4ab",
+    "79d10db1bd6a3116f8f9f2217d03614ce7327d29",
+    "854695efe46e7c828baedf09d8d4b2c0cf2e82d3",
+    "8574265e05f810b6268053801d923ea262642b71",
+    "ac3a219f7ba4e7bed5a86974cec824380b6f8acd",
+    "dec1b6d0eb4da08b04c6b5c5bf93188804ec1a9d"
+  ],
+  "semgrep": "semgrep/semgrep:1.175.0@sha256:b94b53d02fd4a022f9eac4e2af1380f5c3c4c21400e79d3336bdff1d1db5e796",
+  "gitleaks": "ghcr.io/gitleaks/gitleaks:v8.30.1@sha256:c00b6bd0aeb3071cbcb79009cb16a60dd9e0a7c60e2be9ab65d25e6bc8abbb7f",
+  "rules_sha256": "5383e1094b86ca14d301b04ecaeef02ce6a5b6dbc7c9cf91a16a4910d4b5c012",
+  "script_sha256": "94727731c952d8ad3747e84e443f3ca0a6c3ce7779e28ba344f21a40ee9793aa",
+  "changed": {
+    "CONTRIBUTIONS.md": "03f39806764507d473f4b2fd285e3dda0beb89e68916d919c8b2800581839acc",
+    "PROJECT.md": "aa2745fcb9412734e4133edfa7a0f8e500bbc04031050bc2d930b7a5dac18e3f",
+    "evidence/S08.md": "3a31a1fb93c3d6b236f85cccab73df2d02bb0584981c657b8ef372bbdc582606",
+    "findings-register.md": "6190c7a2d5b1be55f5e42da76435f75fca083d5e41c68e46cacc55eba1591eaf",
+    "evidence/S08-M3-test.md": "19ae55ccb69b3bf1f198d51f47906f4515faed0939471c957d26dcb2d1ba158e"
+  },
+  "without_added_lines": [
+    "768cb292ab0560d94f26a936f43d2227da064a0f",
+    "fc8edd279f8af422fe184413d56b0fe0d8dc6247"
+  ],
+  "semgrep_exit": 0,
+  "files": 38,
+  "signals": 4,
+  "gitleaks_version": "v8.30.1",
+  "dir": {
+    "exit": 10,
+    "signals": 1
+  },
+  "commits_scanned": 38,
+  "git": {
+    "exit": 10,
+    "signals": 1
+  },
+  "report_basis": "Same rule IDs, locations and Gitleaks fingerprints as the published reports in this directory.",
+  "independent_report_commit": "ac3a219f7ba4e7bed5a86974cec824380b6f8acd",
+  "independent_report_blob": "5b47fe71cc9875df3ac58501daf7242acf6baa38",
+  "published_reports_sha256": {
+    "semgrep.json": "36efe9531f9eb9d6132ad6c46c288efbd36f81cfc5d308d1f872ba83b222d96e",
+    "gitleaks-dir.json": "09c1f43c29057b780cbe8e456eb68dca3c0e96f0860b4f97d9c9bb59833a69af",
+    "gitleaks-git.json": "8a0fdbbe19fecf4351658a0f49dd787e235d257fcc2f092b45eae06b01bed002"
+  }
+}

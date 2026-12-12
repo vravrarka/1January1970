@@ -1,0 +1,38 @@
+rules:
+  - id: inventory-sql
+    languages: [csharp]
+    severity: WARNING
+    message: Review SQL construction and parameter binding for external values.
+    pattern-either:
+      - pattern: $CMD.CommandText = $SQL;
+      - pattern: new NpgsqlCommand(...)
+      - pattern: $DB.FromSql(...)
+      - pattern: $DB.FromSqlRaw(...)
+      - pattern: $DB.FromSqlInterpolated(...)
+      - pattern: $DB.ExecuteSql(...)
+      - pattern: $DB.ExecuteSqlAsync(...)
+      - pattern: $DB.ExecuteSqlRaw(...)
+      - pattern: $DB.ExecuteSqlRawAsync(...)
+      - pattern: $DB.ExecuteSqlInterpolatedAsync(...)
+  - id: inventory-anonymous
+    languages: [csharp]
+    severity: WARNING
+    message: Check that the anonymous endpoint exposes no protected operation.
+    pattern: $ENDPOINT.AllowAnonymous()
+  - id: inventory-weak-crypto
+    languages: [csharp]
+    severity: WARNING
+    message: Check for weak hashes or non-cryptographic randomness in security operations.
+    pattern-either:
+      - pattern: MD5.HashData(...)
+      - pattern: MD5.Create()
+      - pattern: SHA1.HashData(...)
+      - pattern: SHA1.Create()
+      - pattern: new Random(...)
+      - pattern: Random.Shared
+  - id: inventory-token-validation
+    languages: [csharp]
+    severity: ERROR
+    message: Check explicitly disabled JWT validation.
+    patterns:
+      - pattern-regex: '\b(?:ValidateIssuer|ValidateAudience|ValidateLifetime|ValidateIssuerSigningKey|RequireSignedTokens)\s*=\s*false\b'

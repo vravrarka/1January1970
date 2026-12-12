@@ -76,3 +76,22 @@ jobs:
             application/TestResults/
           if-no-files-found: warn
           retention-days: 30
+
+  security:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Semgrep and Gitleaks
+        run: python3 security/scan.py "$RUNNER_TEMP/s09"
+      - name: Upload S09 reports
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: s09-${{ github.sha }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/s09/
+          if-no-files-found: error
+          retention-days: 30
