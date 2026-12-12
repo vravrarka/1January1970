@@ -1,0 +1,567 @@
+{
+  "http": [
+    {
+      "user": "anon",
+      "method": "GET",
+      "path": "/health",
+      "expected": 200,
+      "actual": 200,
+      "Content-Type": "text/plain",
+      "X-Content-Type-Options": null,
+      "Strict-Transport-Security": "max-age=31536000; includeSubDomains",
+      "Cache-Control": "no-store, no-cache",
+      "Server": null
+    },
+    {
+      "user": "anon",
+      "method": "GET",
+      "path": "/devices",
+      "expected": 403,
+      "actual": 403,
+      "Content-Type": "application/problem+json",
+      "X-Content-Type-Options": null,
+      "Strict-Transport-Security": "max-age=31536000; includeSubDomains",
+      "Cache-Control": null,
+      "Server": "Kestrel",
+      "code": "authentication_required"
+    },
+    {
+      "user": "anon",
+      "method": "GET",
+      "path": "/requests/my",
+      "expected": 403,
+      "actual": 403,
+      "Content-Type": "application/problem+json",
+      "X-Content-Type-Options": null,
+      "Strict-Transport-Security": "max-age=31536000; includeSubDomains",
+      "Cache-Control": null,
+      "Server": "Kestrel",
+      "code": "authentication_required"
+    },
+    {
+      "user": "anon",
+      "method": "GET",
+      "path": "/audit",
+      "expected": 403,
+      "actual": 403,
+      "Content-Type": "application/problem+json",
+      "X-Content-Type-Options": null,
+      "Strict-Transport-Security": "max-age=31536000; includeSubDomains",
+      "Cache-Control": null,
+      "Server": "Kestrel",
+      "code": "authentication_required"
+    },
+    {
+      "user": "student01",
+      "method": "POST",
+      "path": "/auth/login",
+      "expected": 200,
+      "actual": 200,
+      "Content-Type": "application/json; charset=utf-8",
+      "X-Content-Type-Options": null,
+      "Strict-Transport-Security": "max-age=31536000; includeSubDomains",
+      "Cache-Control": null,
+      "Server": "Kestrel"
+    },
+    {
+      "user": "student01",
+      "method": "GET",
+      "path": "/auth/me",
+      "expected": 200,
+      "actual": 200,
+      "Content-Type": "application/json; charset=utf-8",
+      "X-Content-Type-Options": null,
+      "Strict-Transport-Security": "max-age=31536000; includeSubDomains",
+      "Cache-Control": null,
+      "Server": "Kestrel",
+      "role": "student"
+    },
+    {
+      "user": "student02",
+      "method": "POST",
+      "path": "/auth/login",
+      "expected": 200,
+      "actual": 200,
+      "Content-Type": "application/json; charset=utf-8",
+      "X-Content-Type-Options": null,
+      "Strict-Transport-Security": "max-age=31536000; includeSubDomains",
+      "Cache-Control": null,
+      "Server": "Kestrel"
+    },
+    {
+      "user": "student02",
+      "method": "GET",
+      "path": "/auth/me",
+      "expected": 200,
+      "actual": 200,
+      "Content-Type": "application/json; charset=utf-8",
+      "X-Content-Type-Options": null,
+      "Strict-Transport-Security": "max-age=31536000; includeSubDomains",
+      "Cache-Control": null,
+      "Server": "Kestrel",
+      "role": "student"
+    },
+    {
+      "user": "teacher01",
+      "method": "POST",
+      "path": "/auth/login",
+      "expected": 200,
+      "actual": 200,
+      "Content-Type": "application/json; charset=utf-8",
+      "X-Content-Type-Options": null,
+      "Strict-Transport-Security": "max-age=31536000; includeSubDomains",
+      "Cache-Control": null,
+      "Server": "Kestrel"
+    },
+    {
+      "user": "teacher01",
+      "method": "GET",
+      "path": "/auth/me",
+      "expected": 200,
+      "actual": 200,
+      "Content-Type": "application/json; charset=utf-8",
+      "X-Content-Type-Options": null,
+      "Strict-Transport-Security": "max-age=31536000; includeSubDomains",
+      "Cache-Control": null,
+      "Server": "Kestrel",
+      "role": "teacher"
+    },
+    {
+      "user": "admin",
+      "method": "POST",
+      "path": "/auth/login",
+      "expected": 200,
+      "actual": 200,
+      "Content-Type": "application/json; charset=utf-8",
+      "X-Content-Type-Options": null,
+      "Strict-Transport-Security": "max-age=31536000; includeSubDomains",
+      "Cache-Control": null,
+      "Server": "Kestrel"
+    },
+    {
+      "user": "admin",
+      "method": "GET",
+      "path": "/auth/me",
+      "expected": 200,
+      "actual": 200,
+      "Content-Type": "application/json; charset=utf-8",
+      "X-Content-Type-Options": null,
+      "Strict-Transport-Security": "max-age=31536000; includeSubDomains",
+      "Cache-Control": null,
+      "Server": "Kestrel",
+      "role": "admin"
+    },
+    {
+      "user": "student01",
+      "method": "GET",
+      "path": "/devices",
+      "expected": 200,
+      "actual": 200,
+      "Content-Type": "application/json; charset=utf-8",
+      "X-Content-Type-Options": null,
+      "Strict-Transport-Security": "max-age=31536000; includeSubDomains",
+      "Cache-Control": null,
+      "Server": "Kestrel"
+    },
+    {
+      "user": "student01",
+      "method": "POST",
+      "path": "/requests",
+      "expected": 201,
+      "actual": 201,
+      "Content-Type": "application/json; charset=utf-8",
+      "X-Content-Type-Options": null,
+      "Strict-Transport-Security": "max-age=31536000; includeSubDomains",
+      "Cache-Control": null,
+      "Server": "Kestrel"
+    },
+    {
+      "user": "student01",
+      "method": "GET",
+      "path": "/devices",
+      "expected": 200,
+      "actual": 200,
+      "Content-Type": "application/json; charset=utf-8",
+      "X-Content-Type-Options": null,
+      "Strict-Transport-Security": "max-age=31536000; includeSubDomains",
+      "Cache-Control": null,
+      "Server": "Kestrel"
+    },
+    {
+      "user": "student01",
+      "method": "GET",
+      "path": "/requests/my",
+      "expected": 200,
+      "actual": 200,
+      "Content-Type": "application/json; charset=utf-8",
+      "X-Content-Type-Options": null,
+      "Strict-Transport-Security": "max-age=31536000; includeSubDomains",
+      "Cache-Control": null,
+      "Server": "Kestrel",
+      "contains_own_request": true
+    },
+    {
+      "user": "student01",
+      "method": "GET",
+      "path": "/requests/9280195a-ded5-441d-a5af-3d2d5bb18b57",
+      "expected": 200,
+      "actual": 200,
+      "Content-Type": "application/json; charset=utf-8",
+      "X-Content-Type-Options": null,
+      "Strict-Transport-Security": "max-age=31536000; includeSubDomains",
+      "Cache-Control": null,
+      "Server": "Kestrel",
+      "state": "pending"
+    },
+    {
+      "user": "student02",
+      "method": "GET",
+      "path": "/requests/9280195a-ded5-441d-a5af-3d2d5bb18b57",
+      "expected": 403,
+      "actual": 403,
+      "Content-Type": "application/problem+json",
+      "X-Content-Type-Options": null,
+      "Strict-Transport-Security": "max-age=31536000; includeSubDomains",
+      "Cache-Control": null,
+      "Server": "Kestrel",
+      "code": "foreign_request",
+      "contains_request_or_device_id": false
+    },
+    {
+      "user": "student01",
+      "method": "GET",
+      "path": "/requests",
+      "expected": 403,
+      "actual": 403,
+      "Content-Type": "application/problem+json",
+      "X-Content-Type-Options": null,
+      "Strict-Transport-Security": "max-age=31536000; includeSubDomains",
+      "Cache-Control": null,
+      "Server": "Kestrel",
+      "code": "forbidden"
+    },
+    {
+      "user": "teacher01",
+      "method": "GET",
+      "path": "/requests",
+      "expected": 200,
+      "actual": 200,
+      "Content-Type": "application/json; charset=utf-8",
+      "X-Content-Type-Options": null,
+      "Strict-Transport-Security": "max-age=31536000; includeSubDomains",
+      "Cache-Control": null,
+      "Server": "Kestrel"
+    },
+    {
+      "user": "student01",
+      "method": "GET",
+      "path": "/users",
+      "expected": 403,
+      "actual": 403,
+      "Content-Type": "application/problem+json",
+      "X-Content-Type-Options": null,
+      "Strict-Transport-Security": "max-age=31536000; includeSubDomains",
+      "Cache-Control": null,
+      "Server": "Kestrel",
+      "code": "forbidden"
+    },
+    {
+      "user": "admin",
+      "method": "GET",
+      "path": "/users",
+      "expected": 200,
+      "actual": 200,
+      "Content-Type": "application/json; charset=utf-8",
+      "X-Content-Type-Options": null,
+      "Strict-Transport-Security": "max-age=31536000; includeSubDomains",
+      "Cache-Control": null,
+      "Server": "Kestrel"
+    },
+    {
+      "user": "student01",
+      "method": "GET",
+      "path": "/audit",
+      "expected": 403,
+      "actual": 403,
+      "Content-Type": "application/problem+json",
+      "X-Content-Type-Options": null,
+      "Strict-Transport-Security": "max-age=31536000; includeSubDomains",
+      "Cache-Control": null,
+      "Server": "Kestrel",
+      "code": "forbidden"
+    },
+    {
+      "user": "teacher01",
+      "method": "GET",
+      "path": "/audit",
+      "expected": 403,
+      "actual": 403,
+      "Content-Type": "application/problem+json",
+      "X-Content-Type-Options": null,
+      "Strict-Transport-Security": "max-age=31536000; includeSubDomains",
+      "Cache-Control": null,
+      "Server": "Kestrel",
+      "code": "forbidden"
+    },
+    {
+      "user": "admin",
+      "method": "GET",
+      "path": "/audit",
+      "expected": 200,
+      "actual": 200,
+      "Content-Type": "application/json; charset=utf-8",
+      "X-Content-Type-Options": null,
+      "Strict-Transport-Security": "max-age=31536000; includeSubDomains",
+      "Cache-Control": null,
+      "Server": "Kestrel"
+    },
+    {
+      "user": "admin",
+      "method": "GET",
+      "path": "/audit",
+      "expected": 200,
+      "actual": 200,
+      "Content-Type": "application/json; charset=utf-8",
+      "X-Content-Type-Options": null,
+      "Strict-Transport-Security": "max-age=31536000; includeSubDomains",
+      "Cache-Control": null,
+      "Server": "Kestrel",
+      "source_ips": [
+        "172.19.0.3"
+      ]
+    },
+    {
+      "user": "student01",
+      "method": "PATCH",
+      "path": "/requests/9280195a-ded5-441d-a5af-3d2d5bb18b57/review",
+      "expected": 403,
+      "actual": 403,
+      "Content-Type": "application/problem+json",
+      "X-Content-Type-Options": null,
+      "Strict-Transport-Security": "max-age=31536000; includeSubDomains",
+      "Cache-Control": null,
+      "Server": "Kestrel",
+      "code": "forbidden"
+    },
+    {
+      "user": "student01",
+      "method": "GET",
+      "path": "/requests/9280195a-ded5-441d-a5af-3d2d5bb18b57",
+      "expected": 200,
+      "actual": 200,
+      "Content-Type": "application/json; charset=utf-8",
+      "X-Content-Type-Options": null,
+      "Strict-Transport-Security": "max-age=31536000; includeSubDomains",
+      "Cache-Control": null,
+      "Server": "Kestrel",
+      "unchanged": true,
+      "state": "pending",
+      "reviewer_present": false
+    },
+    {
+      "user": "admin",
+      "method": "PATCH",
+      "path": "/requests/9280195a-ded5-441d-a5af-3d2d5bb18b57/review",
+      "expected": 403,
+      "actual": 403,
+      "Content-Type": "application/problem+json",
+      "X-Content-Type-Options": null,
+      "Strict-Transport-Security": "max-age=31536000; includeSubDomains",
+      "Cache-Control": null,
+      "Server": "Kestrel",
+      "code": "forbidden"
+    },
+    {
+      "user": "student01",
+      "method": "GET",
+      "path": "/requests/9280195a-ded5-441d-a5af-3d2d5bb18b57",
+      "expected": 200,
+      "actual": 200,
+      "Content-Type": "application/json; charset=utf-8",
+      "X-Content-Type-Options": null,
+      "Strict-Transport-Security": "max-age=31536000; includeSubDomains",
+      "Cache-Control": null,
+      "Server": "Kestrel",
+      "unchanged": true,
+      "state": "pending",
+      "reviewer_present": false
+    },
+    {
+      "user": "teacher01",
+      "method": "PATCH",
+      "path": "/requests/9280195a-ded5-441d-a5af-3d2d5bb18b57/review",
+      "expected": 200,
+      "actual": 200,
+      "Content-Type": "application/json; charset=utf-8",
+      "X-Content-Type-Options": null,
+      "Strict-Transport-Security": "max-age=31536000; includeSubDomains",
+      "Cache-Control": null,
+      "Server": "Kestrel"
+    },
+    {
+      "user": "student01",
+      "method": "GET",
+      "path": "/requests/9280195a-ded5-441d-a5af-3d2d5bb18b57",
+      "expected": 200,
+      "actual": 200,
+      "Content-Type": "application/json; charset=utf-8",
+      "X-Content-Type-Options": null,
+      "Strict-Transport-Security": "max-age=31536000; includeSubDomains",
+      "Cache-Control": null,
+      "Server": "Kestrel",
+      "reviewer_matches_teacher": true,
+      "state": "rejected",
+      "reviewer_present": true
+    }
+  ],
+  "zap": {
+    "anon": {
+      "exit": 0,
+      "cases": [
+        [
+          "anon",
+          "/health",
+          200
+        ],
+        [
+          "anon",
+          "/devices",
+          403
+        ],
+        [
+          "anon",
+          "/requests/my",
+          403
+        ],
+        [
+          "anon",
+          "/audit",
+          403
+        ]
+      ],
+      "log": [
+        "Job requestor started",
+        "Job requestor requesting URL https://gateway:8443/health",
+        "Job requestor requesting URL https://gateway:8443/devices",
+        "Job requestor requesting URL https://gateway:8443/requests/my",
+        "Job requestor requesting URL https://gateway:8443/audit",
+        "Job requestor finished, time taken: 00:00:00",
+        "Job passiveScan-wait started",
+        "Job passiveScan-wait finished, time taken: 00:00:01",
+        "Job report started",
+        "Job report generated report /tmp/tmp2ym5fy8q/result.json",
+        "Job report finished, time taken: 00:00:00"
+      ]
+    },
+    "auth": {
+      "exit": 0,
+      "cases": [
+        [
+          "student01",
+          "/auth/me",
+          200
+        ],
+        [
+          "student02",
+          "/auth/me",
+          200
+        ],
+        [
+          "teacher01",
+          "/auth/me",
+          200
+        ],
+        [
+          "admin",
+          "/auth/me",
+          200
+        ],
+        [
+          "student01",
+          "/devices",
+          200
+        ],
+        [
+          "student01",
+          "/requests/my",
+          200
+        ],
+        [
+          "student01",
+          "/requests/9280195a-ded5-441d-a5af-3d2d5bb18b57",
+          200
+        ],
+        [
+          "student02",
+          "/requests/9280195a-ded5-441d-a5af-3d2d5bb18b57",
+          403
+        ],
+        [
+          "student01",
+          "/requests",
+          403
+        ],
+        [
+          "teacher01",
+          "/requests",
+          200
+        ],
+        [
+          "student01",
+          "/users",
+          403
+        ],
+        [
+          "admin",
+          "/users",
+          200
+        ],
+        [
+          "student01",
+          "/audit",
+          403
+        ],
+        [
+          "teacher01",
+          "/audit",
+          403
+        ],
+        [
+          "admin",
+          "/audit",
+          200
+        ]
+      ],
+      "log": [
+        "Job requestor started",
+        "Job requestor requesting URL https://gateway:8443/auth/me",
+        "Job requestor requesting URL https://gateway:8443/auth/me",
+        "Job requestor requesting URL https://gateway:8443/auth/me",
+        "Job requestor requesting URL https://gateway:8443/auth/me",
+        "Job requestor requesting URL https://gateway:8443/devices",
+        "Job requestor requesting URL https://gateway:8443/requests/my",
+        "Job requestor requesting URL https://gateway:8443/requests/9280195a-ded5-441d-a5af-3d2d5bb18b57",
+        "Job requestor requesting URL https://gateway:8443/requests/9280195a-ded5-441d-a5af-3d2d5bb18b57",
+        "Job requestor requesting URL https://gateway:8443/requests",
+        "Job requestor requesting URL https://gateway:8443/requests",
+        "Job requestor requesting URL https://gateway:8443/users",
+        "Job requestor requesting URL https://gateway:8443/users",
+        "Job requestor requesting URL https://gateway:8443/audit",
+        "Job requestor requesting URL https://gateway:8443/audit",
+        "Job requestor requesting URL https://gateway:8443/audit",
+        "Job requestor finished, time taken: 00:00:00",
+        "Job passiveScan-wait started",
+        "Job passiveScan-wait finished, time taken: 00:00:01",
+        "Job report started",
+        "Job report generated report /tmp/tmp4lnwkfgu/result.json",
+        "Job report finished, time taken: 00:00:00"
+      ]
+    }
+  },
+  "client_ip": "172.19.0.3",
+  "gateway_frontend_ip": "172.19.0.2",
+  "redirect": {
+    "status": 308,
+    "location": "https://gateway:8443/devices"
+  }
+}

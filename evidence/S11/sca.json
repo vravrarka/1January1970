@@ -1,0 +1,3125 @@
+{
+  "SchemaVersion": 2,
+  "Trivy": {
+    "Version": "0.76.2"
+  },
+  "ReportID": "01a26c38-e06e-7547-bd9d-a5d43dfc30b3",
+  "CreatedAt": "2026-12-13T00:46:36.526347+03:00",
+  "ArtifactName": "nuget",
+  "ArtifactType": "filesystem",
+  "Results": [
+    {
+      "Target": "Inventory.AuditService/packages.lock.json",
+      "Class": "lang-pkgs",
+      "Type": "nuget",
+      "Packages": [
+        {
+          "ID": "Confluent.Kafka@2.6.1",
+          "Name": "Confluent.Kafka",
+          "Identifier": {
+            "PURL": "pkg:nuget/Confluent.Kafka@2.6.1",
+            "UID": "31ffa4ae65acddb2"
+          },
+          "Version": "2.6.1",
+          "Licenses": [
+            "Apache-2.0"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "librdkafka.redist@2.6.1"
+          ],
+          "Locations": [
+            {
+              "StartLine": 5,
+              "EndLine": 12
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "EFCore.NamingConventions@9.0.0",
+          "Name": "EFCore.NamingConventions",
+          "Identifier": {
+            "PURL": "pkg:nuget/EFCore.NamingConventions@9.0.0",
+            "UID": "ff68b6bc3148e73e"
+          },
+          "Version": "9.0.0",
+          "Licenses": [
+            "Apache-2.0"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.EntityFrameworkCore@9.0.1",
+            "Microsoft.EntityFrameworkCore.Relational@9.0.1"
+          ],
+          "Locations": [
+            {
+              "StartLine": 13,
+              "EndLine": 21
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.AspNetCore.Authentication.JwtBearer@10.0.16",
+          "Name": "Microsoft.AspNetCore.Authentication.JwtBearer",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.AspNetCore.Authentication.JwtBearer@10.0.16",
+            "UID": "4d07a0edc26b4470"
+          },
+          "Version": "10.0.16",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.IdentityModel.Protocols.OpenIdConnect@8.19.2"
+          ],
+          "Locations": [
+            {
+              "StartLine": 27,
+              "EndLine": 34
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.Bcl.Cryptography@10.0.16",
+          "Name": "Microsoft.Bcl.Cryptography",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.Bcl.Cryptography@10.0.16",
+            "UID": "5dba1a322fd11064"
+          },
+          "Version": "10.0.16",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 35,
+              "EndLine": 39
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.EntityFrameworkCore@9.0.1",
+          "Name": "Microsoft.EntityFrameworkCore",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.EntityFrameworkCore@9.0.1",
+            "UID": "f1ff5efcd34179c5"
+          },
+          "Version": "9.0.1",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.EntityFrameworkCore.Abstractions@9.0.1",
+            "Microsoft.EntityFrameworkCore.Analyzers@9.0.1"
+          ],
+          "Locations": [
+            {
+              "StartLine": 40,
+              "EndLine": 48
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.EntityFrameworkCore.Abstractions@9.0.1",
+          "Name": "Microsoft.EntityFrameworkCore.Abstractions",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.EntityFrameworkCore.Abstractions@9.0.1",
+            "UID": "95b5587c49602b79"
+          },
+          "Version": "9.0.1",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 49,
+              "EndLine": 53
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.EntityFrameworkCore.Analyzers@9.0.1",
+          "Name": "Microsoft.EntityFrameworkCore.Analyzers",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.EntityFrameworkCore.Analyzers@9.0.1",
+            "UID": "7eabbf45a2799c01"
+          },
+          "Version": "9.0.1",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 54,
+              "EndLine": 58
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.EntityFrameworkCore.Relational@9.0.1",
+          "Name": "Microsoft.EntityFrameworkCore.Relational",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.EntityFrameworkCore.Relational@9.0.1",
+            "UID": "ef435b684c3a40b6"
+          },
+          "Version": "9.0.1",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.EntityFrameworkCore@9.0.1"
+          ],
+          "Locations": [
+            {
+              "StartLine": 59,
+              "EndLine": 66
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.IdentityModel.Abstractions@8.19.2",
+          "Name": "Microsoft.IdentityModel.Abstractions",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.IdentityModel.Abstractions@8.19.2",
+            "UID": "7320589e5a94f874"
+          },
+          "Version": "8.19.2",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 67,
+              "EndLine": 71
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.IdentityModel.JsonWebTokens@8.19.2",
+          "Name": "Microsoft.IdentityModel.JsonWebTokens",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.IdentityModel.JsonWebTokens@8.19.2",
+            "UID": "f5d352df012e7e09"
+          },
+          "Version": "8.19.2",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.IdentityModel.Tokens@8.19.2"
+          ],
+          "Locations": [
+            {
+              "StartLine": 72,
+              "EndLine": 79
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.IdentityModel.Logging@8.19.2",
+          "Name": "Microsoft.IdentityModel.Logging",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.IdentityModel.Logging@8.19.2",
+            "UID": "2bd08b9f48805565"
+          },
+          "Version": "8.19.2",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.IdentityModel.Abstractions@8.19.2"
+          ],
+          "Locations": [
+            {
+              "StartLine": 80,
+              "EndLine": 87
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.IdentityModel.Protocols@8.19.2",
+          "Name": "Microsoft.IdentityModel.Protocols",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.IdentityModel.Protocols@8.19.2",
+            "UID": "6daaad2704cc318f"
+          },
+          "Version": "8.19.2",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.IdentityModel.Tokens@8.19.2"
+          ],
+          "Locations": [
+            {
+              "StartLine": 88,
+              "EndLine": 95
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.IdentityModel.Protocols.OpenIdConnect@8.19.2",
+          "Name": "Microsoft.IdentityModel.Protocols.OpenIdConnect",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.IdentityModel.Protocols.OpenIdConnect@8.19.2",
+            "UID": "1461e6784954e721"
+          },
+          "Version": "8.19.2",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "System.IdentityModel.Tokens.Jwt@8.19.2",
+            "Microsoft.IdentityModel.Protocols@8.19.2"
+          ],
+          "Locations": [
+            {
+              "StartLine": 96,
+              "EndLine": 104
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.IdentityModel.Tokens@8.19.2",
+          "Name": "Microsoft.IdentityModel.Tokens",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.IdentityModel.Tokens@8.19.2",
+            "UID": "11a637071fc4acda"
+          },
+          "Version": "8.19.2",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.Bcl.Cryptography@10.0.16",
+            "Microsoft.IdentityModel.Logging@8.19.2"
+          ],
+          "Locations": [
+            {
+              "StartLine": 105,
+              "EndLine": 113
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Npgsql@9.0.3",
+          "Name": "Npgsql",
+          "Identifier": {
+            "PURL": "pkg:nuget/Npgsql@9.0.3",
+            "UID": "beb22dc8ef4fd439"
+          },
+          "Version": "9.0.3",
+          "Licenses": [
+            "PostgreSQL"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 114,
+              "EndLine": 118
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Npgsql.EntityFrameworkCore.PostgreSQL@9.0.4",
+          "Name": "Npgsql.EntityFrameworkCore.PostgreSQL",
+          "Identifier": {
+            "PURL": "pkg:nuget/Npgsql.EntityFrameworkCore.PostgreSQL@9.0.4",
+            "UID": "3f98cca55c67a7ed"
+          },
+          "Version": "9.0.4",
+          "Licenses": [
+            "PostgreSQL"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.EntityFrameworkCore@9.0.1",
+            "Microsoft.EntityFrameworkCore.Relational@9.0.1",
+            "Npgsql@9.0.3"
+          ],
+          "Locations": [
+            {
+              "StartLine": 119,
+              "EndLine": 128
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "System.IdentityModel.Tokens.Jwt@8.19.2",
+          "Name": "System.IdentityModel.Tokens.Jwt",
+          "Identifier": {
+            "PURL": "pkg:nuget/System.IdentityModel.Tokens.Jwt@8.19.2",
+            "UID": "74ef17d90f646a32"
+          },
+          "Version": "8.19.2",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.IdentityModel.JsonWebTokens@8.19.2",
+            "Microsoft.IdentityModel.Tokens@8.19.2"
+          ],
+          "Locations": [
+            {
+              "StartLine": 129,
+              "EndLine": 137
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "librdkafka.redist@2.6.1",
+          "Name": "librdkafka.redist",
+          "Identifier": {
+            "PURL": "pkg:nuget/librdkafka.redist@2.6.1",
+            "UID": "71b58f5afd572d9f"
+          },
+          "Version": "2.6.1",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 22,
+              "EndLine": 26
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        }
+      ]
+    },
+    {
+      "Target": "Inventory.AuthService/packages.lock.json",
+      "Class": "lang-pkgs",
+      "Type": "nuget",
+      "Packages": [
+        {
+          "ID": "Confluent.Kafka@2.6.1",
+          "Name": "Confluent.Kafka",
+          "Identifier": {
+            "PURL": "pkg:nuget/Confluent.Kafka@2.6.1",
+            "UID": "429d93704a5393a7"
+          },
+          "Version": "2.6.1",
+          "Licenses": [
+            "Apache-2.0"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "librdkafka.redist@2.6.1"
+          ],
+          "Locations": [
+            {
+              "StartLine": 5,
+              "EndLine": 12
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "EFCore.NamingConventions@9.0.0",
+          "Name": "EFCore.NamingConventions",
+          "Identifier": {
+            "PURL": "pkg:nuget/EFCore.NamingConventions@9.0.0",
+            "UID": "a72998746211df5b"
+          },
+          "Version": "9.0.0",
+          "Licenses": [
+            "Apache-2.0"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.EntityFrameworkCore@9.0.1",
+            "Microsoft.EntityFrameworkCore.Relational@9.0.1"
+          ],
+          "Locations": [
+            {
+              "StartLine": 13,
+              "EndLine": 21
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.AspNetCore.Authentication.JwtBearer@10.0.16",
+          "Name": "Microsoft.AspNetCore.Authentication.JwtBearer",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.AspNetCore.Authentication.JwtBearer@10.0.16",
+            "UID": "ccfbfbd08d8acd09"
+          },
+          "Version": "10.0.16",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.IdentityModel.Protocols.OpenIdConnect@8.19.2"
+          ],
+          "Locations": [
+            {
+              "StartLine": 27,
+              "EndLine": 34
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.Bcl.Cryptography@10.0.16",
+          "Name": "Microsoft.Bcl.Cryptography",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.Bcl.Cryptography@10.0.16",
+            "UID": "42a1d1482f7045a1"
+          },
+          "Version": "10.0.16",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 35,
+              "EndLine": 39
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.EntityFrameworkCore@9.0.1",
+          "Name": "Microsoft.EntityFrameworkCore",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.EntityFrameworkCore@9.0.1",
+            "UID": "f109608cf4f567b0"
+          },
+          "Version": "9.0.1",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.EntityFrameworkCore.Abstractions@9.0.1",
+            "Microsoft.EntityFrameworkCore.Analyzers@9.0.1"
+          ],
+          "Locations": [
+            {
+              "StartLine": 40,
+              "EndLine": 48
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.EntityFrameworkCore.Abstractions@9.0.1",
+          "Name": "Microsoft.EntityFrameworkCore.Abstractions",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.EntityFrameworkCore.Abstractions@9.0.1",
+            "UID": "7aba71160cc761cc"
+          },
+          "Version": "9.0.1",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 49,
+              "EndLine": 53
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.EntityFrameworkCore.Analyzers@9.0.1",
+          "Name": "Microsoft.EntityFrameworkCore.Analyzers",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.EntityFrameworkCore.Analyzers@9.0.1",
+            "UID": "fc66f5f7f2e93838"
+          },
+          "Version": "9.0.1",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 54,
+              "EndLine": 58
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.EntityFrameworkCore.Relational@9.0.1",
+          "Name": "Microsoft.EntityFrameworkCore.Relational",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.EntityFrameworkCore.Relational@9.0.1",
+            "UID": "41d9c247c21e8f7f"
+          },
+          "Version": "9.0.1",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.EntityFrameworkCore@9.0.1"
+          ],
+          "Locations": [
+            {
+              "StartLine": 59,
+              "EndLine": 66
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.IdentityModel.Abstractions@8.19.2",
+          "Name": "Microsoft.IdentityModel.Abstractions",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.IdentityModel.Abstractions@8.19.2",
+            "UID": "dc9f498e02540011"
+          },
+          "Version": "8.19.2",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 67,
+              "EndLine": 71
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.IdentityModel.JsonWebTokens@8.19.2",
+          "Name": "Microsoft.IdentityModel.JsonWebTokens",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.IdentityModel.JsonWebTokens@8.19.2",
+            "UID": "e15d3d38f1f92fc4"
+          },
+          "Version": "8.19.2",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.IdentityModel.Tokens@8.19.2"
+          ],
+          "Locations": [
+            {
+              "StartLine": 72,
+              "EndLine": 79
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.IdentityModel.Logging@8.19.2",
+          "Name": "Microsoft.IdentityModel.Logging",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.IdentityModel.Logging@8.19.2",
+            "UID": "49efd31c08a513b0"
+          },
+          "Version": "8.19.2",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.IdentityModel.Abstractions@8.19.2"
+          ],
+          "Locations": [
+            {
+              "StartLine": 80,
+              "EndLine": 87
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.IdentityModel.Protocols@8.19.2",
+          "Name": "Microsoft.IdentityModel.Protocols",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.IdentityModel.Protocols@8.19.2",
+            "UID": "ccdc6e5d705def72"
+          },
+          "Version": "8.19.2",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.IdentityModel.Tokens@8.19.2"
+          ],
+          "Locations": [
+            {
+              "StartLine": 88,
+              "EndLine": 95
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.IdentityModel.Protocols.OpenIdConnect@8.19.2",
+          "Name": "Microsoft.IdentityModel.Protocols.OpenIdConnect",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.IdentityModel.Protocols.OpenIdConnect@8.19.2",
+            "UID": "769c4dea93224d36"
+          },
+          "Version": "8.19.2",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.IdentityModel.Protocols@8.19.2",
+            "System.IdentityModel.Tokens.Jwt@8.19.2"
+          ],
+          "Locations": [
+            {
+              "StartLine": 96,
+              "EndLine": 104
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.IdentityModel.Tokens@8.19.2",
+          "Name": "Microsoft.IdentityModel.Tokens",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.IdentityModel.Tokens@8.19.2",
+            "UID": "7d3b647f7b7a5757"
+          },
+          "Version": "8.19.2",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.Bcl.Cryptography@10.0.16",
+            "Microsoft.IdentityModel.Logging@8.19.2"
+          ],
+          "Locations": [
+            {
+              "StartLine": 105,
+              "EndLine": 113
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Npgsql@9.0.3",
+          "Name": "Npgsql",
+          "Identifier": {
+            "PURL": "pkg:nuget/Npgsql@9.0.3",
+            "UID": "dbc8b7fca7bb193c"
+          },
+          "Version": "9.0.3",
+          "Licenses": [
+            "PostgreSQL"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 114,
+              "EndLine": 118
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Npgsql.EntityFrameworkCore.PostgreSQL@9.0.4",
+          "Name": "Npgsql.EntityFrameworkCore.PostgreSQL",
+          "Identifier": {
+            "PURL": "pkg:nuget/Npgsql.EntityFrameworkCore.PostgreSQL@9.0.4",
+            "UID": "bead68645ed59d60"
+          },
+          "Version": "9.0.4",
+          "Licenses": [
+            "PostgreSQL"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.EntityFrameworkCore@9.0.1",
+            "Microsoft.EntityFrameworkCore.Relational@9.0.1",
+            "Npgsql@9.0.3"
+          ],
+          "Locations": [
+            {
+              "StartLine": 119,
+              "EndLine": 128
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "System.IdentityModel.Tokens.Jwt@8.19.2",
+          "Name": "System.IdentityModel.Tokens.Jwt",
+          "Identifier": {
+            "PURL": "pkg:nuget/System.IdentityModel.Tokens.Jwt@8.19.2",
+            "UID": "31260311a49c9a7"
+          },
+          "Version": "8.19.2",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.IdentityModel.JsonWebTokens@8.19.2",
+            "Microsoft.IdentityModel.Tokens@8.19.2"
+          ],
+          "Locations": [
+            {
+              "StartLine": 129,
+              "EndLine": 137
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "librdkafka.redist@2.6.1",
+          "Name": "librdkafka.redist",
+          "Identifier": {
+            "PURL": "pkg:nuget/librdkafka.redist@2.6.1",
+            "UID": "4d37be707ef763b2"
+          },
+          "Version": "2.6.1",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 22,
+              "EndLine": 26
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        }
+      ]
+    },
+    {
+      "Target": "Inventory.DeviceService/packages.lock.json",
+      "Class": "lang-pkgs",
+      "Type": "nuget",
+      "Packages": [
+        {
+          "ID": "Confluent.Kafka@2.6.1",
+          "Name": "Confluent.Kafka",
+          "Identifier": {
+            "PURL": "pkg:nuget/Confluent.Kafka@2.6.1",
+            "UID": "9276c50632e033b4"
+          },
+          "Version": "2.6.1",
+          "Licenses": [
+            "Apache-2.0"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "librdkafka.redist@2.6.1"
+          ],
+          "Locations": [
+            {
+              "StartLine": 5,
+              "EndLine": 12
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "EFCore.NamingConventions@9.0.0",
+          "Name": "EFCore.NamingConventions",
+          "Identifier": {
+            "PURL": "pkg:nuget/EFCore.NamingConventions@9.0.0",
+            "UID": "84a494a9f309b2c"
+          },
+          "Version": "9.0.0",
+          "Licenses": [
+            "Apache-2.0"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.EntityFrameworkCore@9.0.1",
+            "Microsoft.EntityFrameworkCore.Relational@9.0.1"
+          ],
+          "Locations": [
+            {
+              "StartLine": 13,
+              "EndLine": 21
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.AspNetCore.Authentication.JwtBearer@10.0.16",
+          "Name": "Microsoft.AspNetCore.Authentication.JwtBearer",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.AspNetCore.Authentication.JwtBearer@10.0.16",
+            "UID": "a0d53c319926b572"
+          },
+          "Version": "10.0.16",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.IdentityModel.Protocols.OpenIdConnect@8.19.2"
+          ],
+          "Locations": [
+            {
+              "StartLine": 27,
+              "EndLine": 34
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.Bcl.Cryptography@10.0.16",
+          "Name": "Microsoft.Bcl.Cryptography",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.Bcl.Cryptography@10.0.16",
+            "UID": "cbea21e8b1b1dd62"
+          },
+          "Version": "10.0.16",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 35,
+              "EndLine": 39
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.EntityFrameworkCore@9.0.1",
+          "Name": "Microsoft.EntityFrameworkCore",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.EntityFrameworkCore@9.0.1",
+            "UID": "a4144b415aa326db"
+          },
+          "Version": "9.0.1",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.EntityFrameworkCore.Abstractions@9.0.1",
+            "Microsoft.EntityFrameworkCore.Analyzers@9.0.1"
+          ],
+          "Locations": [
+            {
+              "StartLine": 40,
+              "EndLine": 48
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.EntityFrameworkCore.Abstractions@9.0.1",
+          "Name": "Microsoft.EntityFrameworkCore.Abstractions",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.EntityFrameworkCore.Abstractions@9.0.1",
+            "UID": "e2a4ffc559c7195f"
+          },
+          "Version": "9.0.1",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 49,
+              "EndLine": 53
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.EntityFrameworkCore.Analyzers@9.0.1",
+          "Name": "Microsoft.EntityFrameworkCore.Analyzers",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.EntityFrameworkCore.Analyzers@9.0.1",
+            "UID": "765d62c6467009d7"
+          },
+          "Version": "9.0.1",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 54,
+              "EndLine": 58
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.EntityFrameworkCore.Relational@9.0.1",
+          "Name": "Microsoft.EntityFrameworkCore.Relational",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.EntityFrameworkCore.Relational@9.0.1",
+            "UID": "cecdfcb4296be71c"
+          },
+          "Version": "9.0.1",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.EntityFrameworkCore@9.0.1"
+          ],
+          "Locations": [
+            {
+              "StartLine": 59,
+              "EndLine": 66
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.IdentityModel.Abstractions@8.19.2",
+          "Name": "Microsoft.IdentityModel.Abstractions",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.IdentityModel.Abstractions@8.19.2",
+            "UID": "bc9995158d533f3e"
+          },
+          "Version": "8.19.2",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 67,
+              "EndLine": 71
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.IdentityModel.JsonWebTokens@8.19.2",
+          "Name": "Microsoft.IdentityModel.JsonWebTokens",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.IdentityModel.JsonWebTokens@8.19.2",
+            "UID": "af62effda50dfccf"
+          },
+          "Version": "8.19.2",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.IdentityModel.Tokens@8.19.2"
+          ],
+          "Locations": [
+            {
+              "StartLine": 72,
+              "EndLine": 79
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.IdentityModel.Logging@8.19.2",
+          "Name": "Microsoft.IdentityModel.Logging",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.IdentityModel.Logging@8.19.2",
+            "UID": "3e2814b4763156c3"
+          },
+          "Version": "8.19.2",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.IdentityModel.Abstractions@8.19.2"
+          ],
+          "Locations": [
+            {
+              "StartLine": 80,
+              "EndLine": 87
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.IdentityModel.Protocols@8.19.2",
+          "Name": "Microsoft.IdentityModel.Protocols",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.IdentityModel.Protocols@8.19.2",
+            "UID": "a44d9e300ff03051"
+          },
+          "Version": "8.19.2",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.IdentityModel.Tokens@8.19.2"
+          ],
+          "Locations": [
+            {
+              "StartLine": 88,
+              "EndLine": 95
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.IdentityModel.Protocols.OpenIdConnect@8.19.2",
+          "Name": "Microsoft.IdentityModel.Protocols.OpenIdConnect",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.IdentityModel.Protocols.OpenIdConnect@8.19.2",
+            "UID": "abf2970de55033d"
+          },
+          "Version": "8.19.2",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.IdentityModel.Protocols@8.19.2",
+            "System.IdentityModel.Tokens.Jwt@8.19.2"
+          ],
+          "Locations": [
+            {
+              "StartLine": 96,
+              "EndLine": 104
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.IdentityModel.Tokens@8.19.2",
+          "Name": "Microsoft.IdentityModel.Tokens",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.IdentityModel.Tokens@8.19.2",
+            "UID": "d9cd4bf662b43450"
+          },
+          "Version": "8.19.2",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.Bcl.Cryptography@10.0.16",
+            "Microsoft.IdentityModel.Logging@8.19.2"
+          ],
+          "Locations": [
+            {
+              "StartLine": 105,
+              "EndLine": 113
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Npgsql@9.0.3",
+          "Name": "Npgsql",
+          "Identifier": {
+            "PURL": "pkg:nuget/Npgsql@9.0.3",
+            "UID": "f473490249ee006b"
+          },
+          "Version": "9.0.3",
+          "Licenses": [
+            "PostgreSQL"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 114,
+              "EndLine": 118
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Npgsql.EntityFrameworkCore.PostgreSQL@9.0.4",
+          "Name": "Npgsql.EntityFrameworkCore.PostgreSQL",
+          "Identifier": {
+            "PURL": "pkg:nuget/Npgsql.EntityFrameworkCore.PostgreSQL@9.0.4",
+            "UID": "d841690b5bed428b"
+          },
+          "Version": "9.0.4",
+          "Licenses": [
+            "PostgreSQL"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.EntityFrameworkCore@9.0.1",
+            "Microsoft.EntityFrameworkCore.Relational@9.0.1",
+            "Npgsql@9.0.3"
+          ],
+          "Locations": [
+            {
+              "StartLine": 119,
+              "EndLine": 128
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "System.IdentityModel.Tokens.Jwt@8.19.2",
+          "Name": "System.IdentityModel.Tokens.Jwt",
+          "Identifier": {
+            "PURL": "pkg:nuget/System.IdentityModel.Tokens.Jwt@8.19.2",
+            "UID": "1d1ae34f9e7e93a0"
+          },
+          "Version": "8.19.2",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.IdentityModel.JsonWebTokens@8.19.2",
+            "Microsoft.IdentityModel.Tokens@8.19.2"
+          ],
+          "Locations": [
+            {
+              "StartLine": 129,
+              "EndLine": 137
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "librdkafka.redist@2.6.1",
+          "Name": "librdkafka.redist",
+          "Identifier": {
+            "PURL": "pkg:nuget/librdkafka.redist@2.6.1",
+            "UID": "fa4e95d83c475505"
+          },
+          "Version": "2.6.1",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 22,
+              "EndLine": 26
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        }
+      ]
+    },
+    {
+      "Target": "Inventory.Gateway/packages.lock.json",
+      "Class": "lang-pkgs",
+      "Type": "nuget",
+      "Packages": [
+        {
+          "ID": "Yarp.ReverseProxy@2.2.0",
+          "Name": "Yarp.ReverseProxy",
+          "Identifier": {
+            "PURL": "pkg:nuget/Yarp.ReverseProxy@2.2.0",
+            "UID": "68bcd85e126888fb"
+          },
+          "Version": "2.2.0",
+          "Licenses": [
+            "MIT"
+          ],
+          "Relationship": "direct",
+          "DependsOn": [
+            "System.IO.Hashing@8.0.0"
+          ],
+          "Locations": [
+            {
+              "StartLine": 5,
+              "EndLine": 13
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "System.IO.Hashing@8.0.0",
+          "Name": "System.IO.Hashing",
+          "Identifier": {
+            "PURL": "pkg:nuget/System.IO.Hashing@8.0.0",
+            "UID": "70063429c5bcbf3b"
+          },
+          "Version": "8.0.0",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 14,
+              "EndLine": 18
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        }
+      ]
+    },
+    {
+      "Target": "Inventory.RequestService/packages.lock.json",
+      "Class": "lang-pkgs",
+      "Type": "nuget",
+      "Packages": [
+        {
+          "ID": "Confluent.Kafka@2.6.1",
+          "Name": "Confluent.Kafka",
+          "Identifier": {
+            "PURL": "pkg:nuget/Confluent.Kafka@2.6.1",
+            "UID": "a9c2c6f0a2971186"
+          },
+          "Version": "2.6.1",
+          "Licenses": [
+            "Apache-2.0"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "librdkafka.redist@2.6.1"
+          ],
+          "Locations": [
+            {
+              "StartLine": 5,
+              "EndLine": 12
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "EFCore.NamingConventions@9.0.0",
+          "Name": "EFCore.NamingConventions",
+          "Identifier": {
+            "PURL": "pkg:nuget/EFCore.NamingConventions@9.0.0",
+            "UID": "4b9fc76fc3939722"
+          },
+          "Version": "9.0.0",
+          "Licenses": [
+            "Apache-2.0"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.EntityFrameworkCore@9.0.1",
+            "Microsoft.EntityFrameworkCore.Relational@9.0.1"
+          ],
+          "Locations": [
+            {
+              "StartLine": 13,
+              "EndLine": 21
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.AspNetCore.Authentication.JwtBearer@10.0.16",
+          "Name": "Microsoft.AspNetCore.Authentication.JwtBearer",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.AspNetCore.Authentication.JwtBearer@10.0.16",
+            "UID": "8899c6e5317726f8"
+          },
+          "Version": "10.0.16",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.IdentityModel.Protocols.OpenIdConnect@8.19.2"
+          ],
+          "Locations": [
+            {
+              "StartLine": 27,
+              "EndLine": 34
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.Bcl.Cryptography@10.0.16",
+          "Name": "Microsoft.Bcl.Cryptography",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.Bcl.Cryptography@10.0.16",
+            "UID": "5b4e8bd5dbb06158"
+          },
+          "Version": "10.0.16",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 35,
+              "EndLine": 39
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.EntityFrameworkCore@9.0.1",
+          "Name": "Microsoft.EntityFrameworkCore",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.EntityFrameworkCore@9.0.1",
+            "UID": "447101e3b192d151"
+          },
+          "Version": "9.0.1",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.EntityFrameworkCore.Abstractions@9.0.1",
+            "Microsoft.EntityFrameworkCore.Analyzers@9.0.1"
+          ],
+          "Locations": [
+            {
+              "StartLine": 40,
+              "EndLine": 48
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.EntityFrameworkCore.Abstractions@9.0.1",
+          "Name": "Microsoft.EntityFrameworkCore.Abstractions",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.EntityFrameworkCore.Abstractions@9.0.1",
+            "UID": "794e3d0cde5b9be1"
+          },
+          "Version": "9.0.1",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 49,
+              "EndLine": 53
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.EntityFrameworkCore.Analyzers@9.0.1",
+          "Name": "Microsoft.EntityFrameworkCore.Analyzers",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.EntityFrameworkCore.Analyzers@9.0.1",
+            "UID": "55d4c7bf94839565"
+          },
+          "Version": "9.0.1",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 54,
+              "EndLine": 58
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.EntityFrameworkCore.Relational@9.0.1",
+          "Name": "Microsoft.EntityFrameworkCore.Relational",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.EntityFrameworkCore.Relational@9.0.1",
+            "UID": "78e6090f71765ed6"
+          },
+          "Version": "9.0.1",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.EntityFrameworkCore@9.0.1"
+          ],
+          "Locations": [
+            {
+              "StartLine": 59,
+              "EndLine": 66
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.IdentityModel.Abstractions@8.19.2",
+          "Name": "Microsoft.IdentityModel.Abstractions",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.IdentityModel.Abstractions@8.19.2",
+            "UID": "e2e98dea645bf450"
+          },
+          "Version": "8.19.2",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 67,
+              "EndLine": 71
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.IdentityModel.JsonWebTokens@8.19.2",
+          "Name": "Microsoft.IdentityModel.JsonWebTokens",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.IdentityModel.JsonWebTokens@8.19.2",
+            "UID": "bdaf386937f5f3ad"
+          },
+          "Version": "8.19.2",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.IdentityModel.Tokens@8.19.2"
+          ],
+          "Locations": [
+            {
+              "StartLine": 72,
+              "EndLine": 79
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.IdentityModel.Logging@8.19.2",
+          "Name": "Microsoft.IdentityModel.Logging",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.IdentityModel.Logging@8.19.2",
+            "UID": "468607f4bde8a7f1"
+          },
+          "Version": "8.19.2",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.IdentityModel.Abstractions@8.19.2"
+          ],
+          "Locations": [
+            {
+              "StartLine": 80,
+              "EndLine": 87
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.IdentityModel.Protocols@8.19.2",
+          "Name": "Microsoft.IdentityModel.Protocols",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.IdentityModel.Protocols@8.19.2",
+            "UID": "8d059be7d3915bf3"
+          },
+          "Version": "8.19.2",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.IdentityModel.Tokens@8.19.2"
+          ],
+          "Locations": [
+            {
+              "StartLine": 88,
+              "EndLine": 95
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.IdentityModel.Protocols.OpenIdConnect@8.19.2",
+          "Name": "Microsoft.IdentityModel.Protocols.OpenIdConnect",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.IdentityModel.Protocols.OpenIdConnect@8.19.2",
+            "UID": "1964cd991f4892bb"
+          },
+          "Version": "8.19.2",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.IdentityModel.Protocols@8.19.2",
+            "System.IdentityModel.Tokens.Jwt@8.19.2"
+          ],
+          "Locations": [
+            {
+              "StartLine": 96,
+              "EndLine": 104
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.IdentityModel.Tokens@8.19.2",
+          "Name": "Microsoft.IdentityModel.Tokens",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.IdentityModel.Tokens@8.19.2",
+            "UID": "929633cf20d298c6"
+          },
+          "Version": "8.19.2",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.Bcl.Cryptography@10.0.16",
+            "Microsoft.IdentityModel.Logging@8.19.2"
+          ],
+          "Locations": [
+            {
+              "StartLine": 105,
+              "EndLine": 113
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Npgsql@9.0.3",
+          "Name": "Npgsql",
+          "Identifier": {
+            "PURL": "pkg:nuget/Npgsql@9.0.3",
+            "UID": "c0b003dc20f37a3d"
+          },
+          "Version": "9.0.3",
+          "Licenses": [
+            "PostgreSQL"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 114,
+              "EndLine": 118
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Npgsql.EntityFrameworkCore.PostgreSQL@9.0.4",
+          "Name": "Npgsql.EntityFrameworkCore.PostgreSQL",
+          "Identifier": {
+            "PURL": "pkg:nuget/Npgsql.EntityFrameworkCore.PostgreSQL@9.0.4",
+            "UID": "fee007c861120f75"
+          },
+          "Version": "9.0.4",
+          "Licenses": [
+            "PostgreSQL"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.EntityFrameworkCore@9.0.1",
+            "Microsoft.EntityFrameworkCore.Relational@9.0.1",
+            "Npgsql@9.0.3"
+          ],
+          "Locations": [
+            {
+              "StartLine": 119,
+              "EndLine": 128
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "System.IdentityModel.Tokens.Jwt@8.19.2",
+          "Name": "System.IdentityModel.Tokens.Jwt",
+          "Identifier": {
+            "PURL": "pkg:nuget/System.IdentityModel.Tokens.Jwt@8.19.2",
+            "UID": "752335622a1d2436"
+          },
+          "Version": "8.19.2",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.IdentityModel.JsonWebTokens@8.19.2",
+            "Microsoft.IdentityModel.Tokens@8.19.2"
+          ],
+          "Locations": [
+            {
+              "StartLine": 129,
+              "EndLine": 137
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "librdkafka.redist@2.6.1",
+          "Name": "librdkafka.redist",
+          "Identifier": {
+            "PURL": "pkg:nuget/librdkafka.redist@2.6.1",
+            "UID": "7c5f7e8dc82b8b6f"
+          },
+          "Version": "2.6.1",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 22,
+              "EndLine": 26
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        }
+      ]
+    },
+    {
+      "Target": "Inventory.Shared/packages.lock.json",
+      "Class": "lang-pkgs",
+      "Type": "nuget",
+      "Packages": [
+        {
+          "ID": "Confluent.Kafka@2.6.1",
+          "Name": "Confluent.Kafka",
+          "Identifier": {
+            "PURL": "pkg:nuget/Confluent.Kafka@2.6.1",
+            "UID": "6d20a2e6334b7b2b"
+          },
+          "Version": "2.6.1",
+          "Licenses": [
+            "Apache-2.0"
+          ],
+          "Relationship": "direct",
+          "DependsOn": [
+            "librdkafka.redist@2.6.1"
+          ],
+          "Locations": [
+            {
+              "StartLine": 5,
+              "EndLine": 13
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "EFCore.NamingConventions@9.0.0",
+          "Name": "EFCore.NamingConventions",
+          "Identifier": {
+            "PURL": "pkg:nuget/EFCore.NamingConventions@9.0.0",
+            "UID": "cec8c7bcbd8f35d8"
+          },
+          "Version": "9.0.0",
+          "Licenses": [
+            "Apache-2.0"
+          ],
+          "Relationship": "direct",
+          "DependsOn": [
+            "Microsoft.EntityFrameworkCore@9.0.1",
+            "Microsoft.EntityFrameworkCore.Relational@9.0.1"
+          ],
+          "Locations": [
+            {
+              "StartLine": 14,
+              "EndLine": 23
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.AspNetCore.Authentication.JwtBearer@10.0.16",
+          "Name": "Microsoft.AspNetCore.Authentication.JwtBearer",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.AspNetCore.Authentication.JwtBearer@10.0.16",
+            "UID": "5a757fe50f0eaf89"
+          },
+          "Version": "10.0.16",
+          "Licenses": [
+            "MIT"
+          ],
+          "Relationship": "direct",
+          "DependsOn": [
+            "Microsoft.IdentityModel.Protocols.OpenIdConnect@8.19.2"
+          ],
+          "Locations": [
+            {
+              "StartLine": 24,
+              "EndLine": 32
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.Bcl.Cryptography@10.0.16",
+          "Name": "Microsoft.Bcl.Cryptography",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.Bcl.Cryptography@10.0.16",
+            "UID": "50bfb3340a31b2a7"
+          },
+          "Version": "10.0.16",
+          "Licenses": [
+            "MIT"
+          ],
+          "Relationship": "direct",
+          "Locations": [
+            {
+              "StartLine": 33,
+              "EndLine": 38
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Npgsql.EntityFrameworkCore.PostgreSQL@9.0.4",
+          "Name": "Npgsql.EntityFrameworkCore.PostgreSQL",
+          "Identifier": {
+            "PURL": "pkg:nuget/Npgsql.EntityFrameworkCore.PostgreSQL@9.0.4",
+            "UID": "97dbae0154dc91ea"
+          },
+          "Version": "9.0.4",
+          "Licenses": [
+            "PostgreSQL"
+          ],
+          "Relationship": "direct",
+          "DependsOn": [
+            "Microsoft.EntityFrameworkCore.Relational@9.0.1",
+            "Npgsql@9.0.3",
+            "Microsoft.EntityFrameworkCore@9.0.1"
+          ],
+          "Locations": [
+            {
+              "StartLine": 39,
+              "EndLine": 49
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.EntityFrameworkCore@9.0.1",
+          "Name": "Microsoft.EntityFrameworkCore",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.EntityFrameworkCore@9.0.1",
+            "UID": "cd18af07d771fd1d"
+          },
+          "Version": "9.0.1",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.EntityFrameworkCore.Abstractions@9.0.1",
+            "Microsoft.EntityFrameworkCore.Analyzers@9.0.1"
+          ],
+          "Locations": [
+            {
+              "StartLine": 55,
+              "EndLine": 63
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.EntityFrameworkCore.Abstractions@9.0.1",
+          "Name": "Microsoft.EntityFrameworkCore.Abstractions",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.EntityFrameworkCore.Abstractions@9.0.1",
+            "UID": "c45a1f10e0f809b1"
+          },
+          "Version": "9.0.1",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 64,
+              "EndLine": 68
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.EntityFrameworkCore.Analyzers@9.0.1",
+          "Name": "Microsoft.EntityFrameworkCore.Analyzers",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.EntityFrameworkCore.Analyzers@9.0.1",
+            "UID": "3e3c2417eb16b63c"
+          },
+          "Version": "9.0.1",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 69,
+              "EndLine": 73
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.EntityFrameworkCore.Relational@9.0.1",
+          "Name": "Microsoft.EntityFrameworkCore.Relational",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.EntityFrameworkCore.Relational@9.0.1",
+            "UID": "3b020bbd5a0024a5"
+          },
+          "Version": "9.0.1",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.EntityFrameworkCore@9.0.1"
+          ],
+          "Locations": [
+            {
+              "StartLine": 74,
+              "EndLine": 81
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.IdentityModel.Abstractions@8.19.2",
+          "Name": "Microsoft.IdentityModel.Abstractions",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.IdentityModel.Abstractions@8.19.2",
+            "UID": "860b58da016a6024"
+          },
+          "Version": "8.19.2",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 82,
+              "EndLine": 86
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.IdentityModel.JsonWebTokens@8.19.2",
+          "Name": "Microsoft.IdentityModel.JsonWebTokens",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.IdentityModel.JsonWebTokens@8.19.2",
+            "UID": "b90d4465a2aea008"
+          },
+          "Version": "8.19.2",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.IdentityModel.Tokens@8.19.2"
+          ],
+          "Locations": [
+            {
+              "StartLine": 87,
+              "EndLine": 94
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.IdentityModel.Logging@8.19.2",
+          "Name": "Microsoft.IdentityModel.Logging",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.IdentityModel.Logging@8.19.2",
+            "UID": "8821a7d35ce98b49"
+          },
+          "Version": "8.19.2",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.IdentityModel.Abstractions@8.19.2"
+          ],
+          "Locations": [
+            {
+              "StartLine": 95,
+              "EndLine": 102
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.IdentityModel.Protocols@8.19.2",
+          "Name": "Microsoft.IdentityModel.Protocols",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.IdentityModel.Protocols@8.19.2",
+            "UID": "b9ed99fb27d5edf6"
+          },
+          "Version": "8.19.2",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.IdentityModel.Tokens@8.19.2"
+          ],
+          "Locations": [
+            {
+              "StartLine": 103,
+              "EndLine": 110
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.IdentityModel.Protocols.OpenIdConnect@8.19.2",
+          "Name": "Microsoft.IdentityModel.Protocols.OpenIdConnect",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.IdentityModel.Protocols.OpenIdConnect@8.19.2",
+            "UID": "3709ea7d0ae2c647"
+          },
+          "Version": "8.19.2",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.IdentityModel.Protocols@8.19.2",
+            "System.IdentityModel.Tokens.Jwt@8.19.2"
+          ],
+          "Locations": [
+            {
+              "StartLine": 111,
+              "EndLine": 119
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.IdentityModel.Tokens@8.19.2",
+          "Name": "Microsoft.IdentityModel.Tokens",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.IdentityModel.Tokens@8.19.2",
+            "UID": "cd08ba802abcda3"
+          },
+          "Version": "8.19.2",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.Bcl.Cryptography@10.0.16",
+            "Microsoft.IdentityModel.Logging@8.19.2"
+          ],
+          "Locations": [
+            {
+              "StartLine": 120,
+              "EndLine": 128
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Npgsql@9.0.3",
+          "Name": "Npgsql",
+          "Identifier": {
+            "PURL": "pkg:nuget/Npgsql@9.0.3",
+            "UID": "ac73518810c14090"
+          },
+          "Version": "9.0.3",
+          "Licenses": [
+            "PostgreSQL"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 129,
+              "EndLine": 133
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "System.IdentityModel.Tokens.Jwt@8.19.2",
+          "Name": "System.IdentityModel.Tokens.Jwt",
+          "Identifier": {
+            "PURL": "pkg:nuget/System.IdentityModel.Tokens.Jwt@8.19.2",
+            "UID": "6cad9ddaa392359b"
+          },
+          "Version": "8.19.2",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.IdentityModel.Tokens@8.19.2",
+            "Microsoft.IdentityModel.JsonWebTokens@8.19.2"
+          ],
+          "Locations": [
+            {
+              "StartLine": 134,
+              "EndLine": 142
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "librdkafka.redist@2.6.1",
+          "Name": "librdkafka.redist",
+          "Identifier": {
+            "PURL": "pkg:nuget/librdkafka.redist@2.6.1",
+            "UID": "a34829ba3fc52702"
+          },
+          "Version": "2.6.1",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 50,
+              "EndLine": 54
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        }
+      ]
+    },
+    {
+      "Target": "Inventory.Tests/packages.lock.json",
+      "Class": "lang-pkgs",
+      "Type": "nuget",
+      "Packages": [
+        {
+          "ID": "Microsoft.NET.Test.Sdk@17.11.1",
+          "Name": "Microsoft.NET.Test.Sdk",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.NET.Test.Sdk@17.11.1",
+            "UID": "1745fe31dc8b4798"
+          },
+          "Version": "17.11.1",
+          "Licenses": [
+            "MIT"
+          ],
+          "Relationship": "direct",
+          "DependsOn": [
+            "Microsoft.TestPlatform.TestHost@17.11.1",
+            "Microsoft.CodeCoverage@17.11.1"
+          ],
+          "Locations": [
+            {
+              "StartLine": 5,
+              "EndLine": 14
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "xunit@2.9.2",
+          "Name": "xunit",
+          "Identifier": {
+            "PURL": "pkg:nuget/xunit@2.9.2",
+            "UID": "7e5ffee0ac2f729e"
+          },
+          "Version": "2.9.2",
+          "Licenses": [
+            "Apache-2.0"
+          ],
+          "Relationship": "direct",
+          "DependsOn": [
+            "xunit.analyzers@1.16.0",
+            "xunit.assert@2.9.2",
+            "xunit.core@2.9.2"
+          ],
+          "Locations": [
+            {
+              "StartLine": 15,
+              "EndLine": 25
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "xunit.runner.visualstudio@2.8.2",
+          "Name": "xunit.runner.visualstudio",
+          "Identifier": {
+            "PURL": "pkg:nuget/xunit.runner.visualstudio@2.8.2",
+            "UID": "43f8461c49aad63e"
+          },
+          "Version": "2.8.2",
+          "Licenses": [
+            "Apache-2.0"
+          ],
+          "Relationship": "direct",
+          "Locations": [
+            {
+              "StartLine": 26,
+              "EndLine": 31
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Confluent.Kafka@2.6.1",
+          "Name": "Confluent.Kafka",
+          "Identifier": {
+            "PURL": "pkg:nuget/Confluent.Kafka@2.6.1",
+            "UID": "be425878773ace94"
+          },
+          "Version": "2.6.1",
+          "Licenses": [
+            "Apache-2.0"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "librdkafka.redist@2.6.1"
+          ],
+          "Locations": [
+            {
+              "StartLine": 32,
+              "EndLine": 39
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "EFCore.NamingConventions@9.0.0",
+          "Name": "EFCore.NamingConventions",
+          "Identifier": {
+            "PURL": "pkg:nuget/EFCore.NamingConventions@9.0.0",
+            "UID": "abef34cfad917e68"
+          },
+          "Version": "9.0.0",
+          "Licenses": [
+            "Apache-2.0"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.EntityFrameworkCore@9.0.1",
+            "Microsoft.EntityFrameworkCore.Relational@9.0.1",
+            "Microsoft.Extensions.DependencyInjection.Abstractions@9.0.1"
+          ],
+          "Locations": [
+            {
+              "StartLine": 40,
+              "EndLine": 49
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.AspNetCore.Authentication.JwtBearer@10.0.16",
+          "Name": "Microsoft.AspNetCore.Authentication.JwtBearer",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.AspNetCore.Authentication.JwtBearer@10.0.16",
+            "UID": "55013d4a6fdc12c"
+          },
+          "Version": "10.0.16",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.IdentityModel.Protocols.OpenIdConnect@8.19.2"
+          ],
+          "Locations": [
+            {
+              "StartLine": 55,
+              "EndLine": 62
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.Bcl.Cryptography@10.0.16",
+          "Name": "Microsoft.Bcl.Cryptography",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.Bcl.Cryptography@10.0.16",
+            "UID": "3c7ab498f3704dfd"
+          },
+          "Version": "10.0.16",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 63,
+              "EndLine": 67
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.CodeCoverage@17.11.1",
+          "Name": "Microsoft.CodeCoverage",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.CodeCoverage@17.11.1",
+            "UID": "9881740d27bd82c5"
+          },
+          "Version": "17.11.1",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 68,
+              "EndLine": 72
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.EntityFrameworkCore@9.0.1",
+          "Name": "Microsoft.EntityFrameworkCore",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.EntityFrameworkCore@9.0.1",
+            "UID": "dfadf8f48be5f97c"
+          },
+          "Version": "9.0.1",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.EntityFrameworkCore.Abstractions@9.0.1",
+            "Microsoft.EntityFrameworkCore.Analyzers@9.0.1",
+            "Microsoft.Extensions.Caching.Memory@9.0.1",
+            "Microsoft.Extensions.Logging@9.0.1"
+          ],
+          "Locations": [
+            {
+              "StartLine": 73,
+              "EndLine": 83
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.EntityFrameworkCore.Abstractions@9.0.1",
+          "Name": "Microsoft.EntityFrameworkCore.Abstractions",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.EntityFrameworkCore.Abstractions@9.0.1",
+            "UID": "1cbcb02012836447"
+          },
+          "Version": "9.0.1",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 84,
+              "EndLine": 88
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.EntityFrameworkCore.Analyzers@9.0.1",
+          "Name": "Microsoft.EntityFrameworkCore.Analyzers",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.EntityFrameworkCore.Analyzers@9.0.1",
+            "UID": "93ab9f9b0721de4b"
+          },
+          "Version": "9.0.1",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 89,
+              "EndLine": 93
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.EntityFrameworkCore.Relational@9.0.1",
+          "Name": "Microsoft.EntityFrameworkCore.Relational",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.EntityFrameworkCore.Relational@9.0.1",
+            "UID": "32e2cf11ff9933d3"
+          },
+          "Version": "9.0.1",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.EntityFrameworkCore@9.0.1",
+            "Microsoft.Extensions.Caching.Memory@9.0.1",
+            "Microsoft.Extensions.Configuration.Abstractions@9.0.1",
+            "Microsoft.Extensions.Logging@9.0.1"
+          ],
+          "Locations": [
+            {
+              "StartLine": 94,
+              "EndLine": 104
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.Extensions.Caching.Abstractions@9.0.1",
+          "Name": "Microsoft.Extensions.Caching.Abstractions",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.Extensions.Caching.Abstractions@9.0.1",
+            "UID": "9a9f14212cd47616"
+          },
+          "Version": "9.0.1",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.Extensions.Primitives@9.0.1"
+          ],
+          "Locations": [
+            {
+              "StartLine": 105,
+              "EndLine": 112
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.Extensions.Caching.Memory@9.0.1",
+          "Name": "Microsoft.Extensions.Caching.Memory",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.Extensions.Caching.Memory@9.0.1",
+            "UID": "c7a437fc668458ce"
+          },
+          "Version": "9.0.1",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.Extensions.Caching.Abstractions@9.0.1",
+            "Microsoft.Extensions.DependencyInjection.Abstractions@9.0.1",
+            "Microsoft.Extensions.Logging.Abstractions@9.0.1",
+            "Microsoft.Extensions.Options@9.0.1",
+            "Microsoft.Extensions.Primitives@9.0.1"
+          ],
+          "Locations": [
+            {
+              "StartLine": 113,
+              "EndLine": 124
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.Extensions.Configuration.Abstractions@9.0.1",
+          "Name": "Microsoft.Extensions.Configuration.Abstractions",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.Extensions.Configuration.Abstractions@9.0.1",
+            "UID": "fd02cdf91bf6532c"
+          },
+          "Version": "9.0.1",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.Extensions.Primitives@9.0.1"
+          ],
+          "Locations": [
+            {
+              "StartLine": 125,
+              "EndLine": 132
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.Extensions.DependencyInjection@9.0.1",
+          "Name": "Microsoft.Extensions.DependencyInjection",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.Extensions.DependencyInjection@9.0.1",
+            "UID": "4e6ca6fa93b61b8c"
+          },
+          "Version": "9.0.1",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.Extensions.DependencyInjection.Abstractions@9.0.1"
+          ],
+          "Locations": [
+            {
+              "StartLine": 133,
+              "EndLine": 140
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.Extensions.DependencyInjection.Abstractions@9.0.1",
+          "Name": "Microsoft.Extensions.DependencyInjection.Abstractions",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.Extensions.DependencyInjection.Abstractions@9.0.1",
+            "UID": "32908809cf33f958"
+          },
+          "Version": "9.0.1",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 141,
+              "EndLine": 145
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.Extensions.Logging@9.0.1",
+          "Name": "Microsoft.Extensions.Logging",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.Extensions.Logging@9.0.1",
+            "UID": "980bb83477630d60"
+          },
+          "Version": "9.0.1",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.Extensions.Logging.Abstractions@9.0.1",
+            "Microsoft.Extensions.Options@9.0.1",
+            "Microsoft.Extensions.DependencyInjection@9.0.1"
+          ],
+          "Locations": [
+            {
+              "StartLine": 146,
+              "EndLine": 155
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.Extensions.Logging.Abstractions@9.0.1",
+          "Name": "Microsoft.Extensions.Logging.Abstractions",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.Extensions.Logging.Abstractions@9.0.1",
+            "UID": "ffd048dce7ec25c2"
+          },
+          "Version": "9.0.1",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.Extensions.DependencyInjection.Abstractions@9.0.1"
+          ],
+          "Locations": [
+            {
+              "StartLine": 156,
+              "EndLine": 163
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.Extensions.Options@9.0.1",
+          "Name": "Microsoft.Extensions.Options",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.Extensions.Options@9.0.1",
+            "UID": "ce1f06d0f67460ee"
+          },
+          "Version": "9.0.1",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.Extensions.DependencyInjection.Abstractions@9.0.1",
+            "Microsoft.Extensions.Primitives@9.0.1"
+          ],
+          "Locations": [
+            {
+              "StartLine": 164,
+              "EndLine": 172
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.Extensions.Primitives@9.0.1",
+          "Name": "Microsoft.Extensions.Primitives",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.Extensions.Primitives@9.0.1",
+            "UID": "8dc20e32b738f8bb"
+          },
+          "Version": "9.0.1",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 173,
+              "EndLine": 177
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.IdentityModel.Abstractions@8.19.2",
+          "Name": "Microsoft.IdentityModel.Abstractions",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.IdentityModel.Abstractions@8.19.2",
+            "UID": "4d4d1a1705e5f563"
+          },
+          "Version": "8.19.2",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 178,
+              "EndLine": 182
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.IdentityModel.JsonWebTokens@8.19.2",
+          "Name": "Microsoft.IdentityModel.JsonWebTokens",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.IdentityModel.JsonWebTokens@8.19.2",
+            "UID": "6c0ff3416cc5bf77"
+          },
+          "Version": "8.19.2",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.IdentityModel.Tokens@8.19.2"
+          ],
+          "Locations": [
+            {
+              "StartLine": 183,
+              "EndLine": 190
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.IdentityModel.Logging@8.19.2",
+          "Name": "Microsoft.IdentityModel.Logging",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.IdentityModel.Logging@8.19.2",
+            "UID": "ddbaba296e0bd0f"
+          },
+          "Version": "8.19.2",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.IdentityModel.Abstractions@8.19.2"
+          ],
+          "Locations": [
+            {
+              "StartLine": 191,
+              "EndLine": 198
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.IdentityModel.Protocols@8.19.2",
+          "Name": "Microsoft.IdentityModel.Protocols",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.IdentityModel.Protocols@8.19.2",
+            "UID": "80f0d873054343b7"
+          },
+          "Version": "8.19.2",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.IdentityModel.Tokens@8.19.2"
+          ],
+          "Locations": [
+            {
+              "StartLine": 199,
+              "EndLine": 206
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.IdentityModel.Protocols.OpenIdConnect@8.19.2",
+          "Name": "Microsoft.IdentityModel.Protocols.OpenIdConnect",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.IdentityModel.Protocols.OpenIdConnect@8.19.2",
+            "UID": "874f6cfddc091b09"
+          },
+          "Version": "8.19.2",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.IdentityModel.Protocols@8.19.2",
+            "System.IdentityModel.Tokens.Jwt@8.19.2"
+          ],
+          "Locations": [
+            {
+              "StartLine": 207,
+              "EndLine": 215
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.IdentityModel.Tokens@8.19.2",
+          "Name": "Microsoft.IdentityModel.Tokens",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.IdentityModel.Tokens@8.19.2",
+            "UID": "b1a00e2bdb5b0d24"
+          },
+          "Version": "8.19.2",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.Bcl.Cryptography@10.0.16",
+            "Microsoft.Extensions.Logging.Abstractions@9.0.1",
+            "Microsoft.IdentityModel.Logging@8.19.2"
+          ],
+          "Locations": [
+            {
+              "StartLine": 216,
+              "EndLine": 225
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.TestPlatform.ObjectModel@17.11.1",
+          "Name": "Microsoft.TestPlatform.ObjectModel",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.TestPlatform.ObjectModel@17.11.1",
+            "UID": "1b754a75503bf291"
+          },
+          "Version": "17.11.1",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 226,
+              "EndLine": 230
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.TestPlatform.TestHost@17.11.1",
+          "Name": "Microsoft.TestPlatform.TestHost",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.TestPlatform.TestHost@17.11.1",
+            "UID": "a2140ba659bd2203"
+          },
+          "Version": "17.11.1",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.TestPlatform.ObjectModel@17.11.1",
+            "Newtonsoft.Json@13.0.1"
+          ],
+          "Locations": [
+            {
+              "StartLine": 231,
+              "EndLine": 239
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Newtonsoft.Json@13.0.1",
+          "Name": "Newtonsoft.Json",
+          "Identifier": {
+            "PURL": "pkg:nuget/Newtonsoft.Json@13.0.1",
+            "UID": "3d25a8321aac578d"
+          },
+          "Version": "13.0.1",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 240,
+              "EndLine": 244
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Npgsql@9.0.3",
+          "Name": "Npgsql",
+          "Identifier": {
+            "PURL": "pkg:nuget/Npgsql@9.0.3",
+            "UID": "2a72dd100f51f90b"
+          },
+          "Version": "9.0.3",
+          "Licenses": [
+            "PostgreSQL"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.Extensions.Logging.Abstractions@9.0.1"
+          ],
+          "Locations": [
+            {
+              "StartLine": 245,
+              "EndLine": 252
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Npgsql.EntityFrameworkCore.PostgreSQL@9.0.4",
+          "Name": "Npgsql.EntityFrameworkCore.PostgreSQL",
+          "Identifier": {
+            "PURL": "pkg:nuget/Npgsql.EntityFrameworkCore.PostgreSQL@9.0.4",
+            "UID": "371459a2bb9f2717"
+          },
+          "Version": "9.0.4",
+          "Licenses": [
+            "PostgreSQL"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.EntityFrameworkCore@9.0.1",
+            "Microsoft.EntityFrameworkCore.Relational@9.0.1",
+            "Npgsql@9.0.3"
+          ],
+          "Locations": [
+            {
+              "StartLine": 253,
+              "EndLine": 262
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "System.IdentityModel.Tokens.Jwt@8.19.2",
+          "Name": "System.IdentityModel.Tokens.Jwt",
+          "Identifier": {
+            "PURL": "pkg:nuget/System.IdentityModel.Tokens.Jwt@8.19.2",
+            "UID": "68bfca79b7e00488"
+          },
+          "Version": "8.19.2",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.IdentityModel.JsonWebTokens@8.19.2",
+            "Microsoft.IdentityModel.Tokens@8.19.2"
+          ],
+          "Locations": [
+            {
+              "StartLine": 263,
+              "EndLine": 271
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "librdkafka.redist@2.6.1",
+          "Name": "librdkafka.redist",
+          "Identifier": {
+            "PURL": "pkg:nuget/librdkafka.redist@2.6.1",
+            "UID": "bd18c45060328164"
+          },
+          "Version": "2.6.1",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 50,
+              "EndLine": 54
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "xunit.abstractions@2.0.3",
+          "Name": "xunit.abstractions",
+          "Identifier": {
+            "PURL": "pkg:nuget/xunit.abstractions@2.0.3",
+            "UID": "940e453a3113191a"
+          },
+          "Version": "2.0.3",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 272,
+              "EndLine": 276
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "xunit.analyzers@1.16.0",
+          "Name": "xunit.analyzers",
+          "Identifier": {
+            "PURL": "pkg:nuget/xunit.analyzers@1.16.0",
+            "UID": "a83bc16201948ff"
+          },
+          "Version": "1.16.0",
+          "Licenses": [
+            "Apache-2.0"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 277,
+              "EndLine": 281
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "xunit.assert@2.9.2",
+          "Name": "xunit.assert",
+          "Identifier": {
+            "PURL": "pkg:nuget/xunit.assert@2.9.2",
+            "UID": "f3aece2b670a4e14"
+          },
+          "Version": "2.9.2",
+          "Licenses": [
+            "Apache-2.0"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 282,
+              "EndLine": 286
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "xunit.core@2.9.2",
+          "Name": "xunit.core",
+          "Identifier": {
+            "PURL": "pkg:nuget/xunit.core@2.9.2",
+            "UID": "3d01941479f33193"
+          },
+          "Version": "2.9.2",
+          "Licenses": [
+            "Apache-2.0"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "xunit.extensibility.core@2.9.2",
+            "xunit.extensibility.execution@2.9.2"
+          ],
+          "Locations": [
+            {
+              "StartLine": 287,
+              "EndLine": 295
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "xunit.extensibility.core@2.9.2",
+          "Name": "xunit.extensibility.core",
+          "Identifier": {
+            "PURL": "pkg:nuget/xunit.extensibility.core@2.9.2",
+            "UID": "173c4b439a0c5f33"
+          },
+          "Version": "2.9.2",
+          "Licenses": [
+            "Apache-2.0"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "xunit.abstractions@2.0.3"
+          ],
+          "Locations": [
+            {
+              "StartLine": 296,
+              "EndLine": 303
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "xunit.extensibility.execution@2.9.2",
+          "Name": "xunit.extensibility.execution",
+          "Identifier": {
+            "PURL": "pkg:nuget/xunit.extensibility.execution@2.9.2",
+            "UID": "bb61019fedb87b42"
+          },
+          "Version": "2.9.2",
+          "Licenses": [
+            "Apache-2.0"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "xunit.extensibility.core@2.9.2"
+          ],
+          "Locations": [
+            {
+              "StartLine": 304,
+              "EndLine": 311
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        }
+      ]
+    }
+  ]
+}

@@ -95,3 +95,38 @@ jobs:
           path: ${{ runner.temp }}/s09/
           if-no-files-found: error
           retention-days: 30
+
+  components:
+    name: S11 NuGet, CycloneDX and image scans
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-dotnet@a98b56852c35b8e3190ac28c8c2271da59106c68
+        env:
+          DOTNET_INSTALL_DIR: ${{ runner.temp }}/dotnet-10
+        with:
+          dotnet-version: '10.0.405'
+      - name: Install Trivy and Syft with verified checksums
+        working-directory: ${{ runner.temp }}
+        run: |
+          mkdir s11-tools
+          curl -fsSL --retry 3 https://github.com/aquasecurity/trivy/releases/download/v0.76.2/trivy_0.76.2_Linux-64bit.tar.gz -o trivy.tgz
+          curl -fsSL --retry 3 https://github.com/anchore/syft/releases/download/v1.57.1/syft_1.57.1_linux_amd64.tar.gz -o syft.tgz
+          echo "bc0fc726e017b8927a62b2d3531d7a84ee01769daf5c99ed866dced54089fdbf  trivy.tgz" | sha256sum --check
+          echo "bf52519eb57f675d47c07d43213cb6dff6449f3d6d1147ff6701ed91f44eef0c  syft.tgz" | sha256sum --check
+          tar -xzf trivy.tgz -C s11-tools trivy
+          tar -xzf syft.tgz -C s11-tools syft
+          echo "$RUNNER_TEMP/s11-tools" >> "$GITHUB_PATH"
+      - name: Scan resolved dependencies, build images and collect SBOMs and image reports
+        run: python3 security/s11.py "$RUNNER_TEMP/s11"
+      - name: Upload S11 reports
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: s11-${{ github.sha }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/s11/
+          if-no-files-found: error
+          retention-days: 30
