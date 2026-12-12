@@ -67,11 +67,12 @@ def collect(app, out, info):
         folder.mkdir()
         with tempfile.TemporaryDirectory() as temp:
             temp = Path(temp)
-            run("docker", "build", "--iidfile", temp / "id", "-f", recipe, ".", cwd=app)
-            ref = (temp / "id").read_text().strip()
-            image = json.loads(read("docker", "image", "inspect", ref))[0]
+            # BuildKit's iidfile can contain a config digest that Docker cannot inspect.
+            tag = f"inventory-s11/{name.lower()}:{info['commit'][:12]}"
+            run("docker", "build", "-t", tag, "-f", recipe, ".", cwd=app)
+            image = json.loads(read("docker", "image", "inspect", tag))[0]
             images[name] = dict(id=image["Id"], platform=image["Os"] + "/" + image["Architecture"])
-            run("docker", "image", "save", "-o", "image.tar", ref, cwd=temp)
+            run("docker", "image", "save", "-o", "image.tar", image["Id"], cwd=temp)
             # Docker may identify the manifest index, while Trivy reports the image config.
             with tarfile.open(temp / "image.tar") as archive:
                 manifest, = json.load(archive.extractfile("manifest.json"))

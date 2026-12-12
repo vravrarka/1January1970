@@ -257,7 +257,8 @@ python3 security/s11.py "$out" && cat "$out/run.json"
 - `nuget/` содержит полученные при restore файлы packages.lock.json всех семи
   проектов, включая тесты. Trivy проверяет разрешённые версии прямых
   и транзитивных зависимостей и пишет результат в `sca.json`.
-- Для каждого Dockerfile из `application/src` собирается конечный образ.
+- Для каждого Dockerfile из `application/src` собирается конечный образ
+  с локальным тегом `inventory-s11/<проект в нижнем регистре>:<12 символов SHA>`.
   Один и тот же архив docker save читают Syft (`image.cdx.json`, состав
   в формате CycloneDX) и Trivy (`image-scan.json`, пакеты ОС и приложения).
   PostgreSQL и Kafka в эту область не входят.
