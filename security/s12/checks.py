@@ -62,7 +62,8 @@ def passive(mode, cases):
         (Path(tmp) / "home").mkdir()
         path = Path(tmp) / "plan.yaml"
         path.write_text(json.dumps(plan))
-        result = subprocess.run(["zap.sh", "-cmd", "-dir", tmp + "/home", "-autorun", str(path)],
+        result = subprocess.run(["zap.sh", "-cmd", "-silent", "-notel", "-dir", tmp + "/home",
+                                 "-autorun", str(path)],
                                 stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True, timeout=240)
         log = result.stdout
         for secret in tokens.values():
@@ -88,6 +89,8 @@ for attempt in range(60):
         tls.load_verify_locations(cadata=pem)
         with closing(http.client.HTTPSConnection("gateway", 8443, context=tls, timeout=3)) as c:
             c.request("GET", "/devices")
+            checks["client_ip"] = c.sock.getsockname()[0]
+            checks["gateway_frontend_ip"] = c.sock.getpeername()[0]
             if c.getresponse().status == 403:
                 break
     except OSError:
