@@ -180,3 +180,10 @@
 
 [Команды и ограничения](application/README.md#статический-анализ-и-поиск-секретов) ·
 [Реестр находок и решений](findings-register.md) · [Результаты](evidence/S09/)
+
+## 12. Проверки S11
+
+[Как повторить SCA, сборку SBOM и проверку образов](application/README.md#s11-зависимости-и-образы) ·
+[Версия и образы](evidence/S11/run.json) · [SCA](evidence/S11/sca.json) ·
+[Графы NuGet, SBOM и отчёты Trivy](evidence/S11/reports.zip) ·
+[Разбор результатов](findings-register.md#s11-зависимости-и-образы)

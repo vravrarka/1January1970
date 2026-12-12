@@ -1,0 +1,66 @@
+{
+  "commit": "ef3d24680bebd67f2370545d1d3da46cdd34ce30",
+  "application_tree": "141c7993166e6bf6b85d71dee89776bb909a8c10",
+  "started": "2026-12-12T21:46:34.650784+00:00",
+  "script_sha256": "51562594058e985dac4e4bb2c8e39bc331a043bec5f6787b8494513b73fbaa97",
+  "complete": true,
+  "sdk": "10.0.405",
+  "trivy": {
+    "Version": "0.76.2",
+    "VulnerabilityDB": {
+      "Version": 2,
+      "NextUpdate": "2026-12-13T19:19:00.066135435Z",
+      "UpdatedAt": "2026-12-12T19:19:00.066135615Z",
+      "DownloadedAt": "2026-12-12T21:41:22.341101Z"
+    }
+  },
+  "syft": "1.57.1",
+  "docker": "29.0.1",
+  "images": {
+    "Inventory.AuditService": {
+      "id": "sha256:8d31a3e5da10668010fe55191d65b0e64a8ba150cb6a4e3b8b61eb63b5c58775",
+      "platform": "linux/arm64",
+      "config_id": "sha256:5d6409077cb125aee8b8ff96779afe7ade23652d75738fd123772b781585ca8e"
+    },
+    "Inventory.AuthService": {
+      "id": "sha256:036be1363d5b2bc7aea4d698a2b878d4bc793fb1e27514dfef033edfb7a38729",
+      "platform": "linux/arm64",
+      "config_id": "sha256:80c4a002028451150046c8593b9986c092b291d1f3bc2a8cc681dd089b37fb4f"
+    },
+    "Inventory.DeviceService": {
+      "id": "sha256:00b90984726683b76887c09684fc5628820d15bf32ad21aea3588c176ad5fd4b",
+      "platform": "linux/arm64",
+      "config_id": "sha256:607ae450cb21aa4be53681a7eec35d6b2adc8e22edd8c74ab6954e1eba17b643"
+    },
+    "Inventory.Gateway": {
+      "id": "sha256:911a5b19922d1046f656656b46452f7375324738ab1045fc467e6371425e4080",
+      "platform": "linux/arm64",
+      "config_id": "sha256:0f764b07d1ceb7d9325f515122755692793af9efa486e888dfc04b4a7391e956"
+    },
+    "Inventory.RequestService": {
+      "id": "sha256:08a2c261f4b0f422017da6e37054d10948390517857d757c2490aecf1befaa45",
+      "platform": "linux/arm64",
+      "config_id": "sha256:a489177bfa1dfac8fb0b5c39517bb9fb79a0699a35b3d5bed85e79430c3e67d8"
+    }
+  },
+  "sha256": {
+    "Inventory.AuditService/image-scan.json": "d078f87d50ab1c9e9b524a69394020c801e4ec9353c50459e0b6eb58027bd973",
+    "Inventory.AuditService/image.cdx.json": "7eddd505c68b187eaefd192591484b4bfbc571a243160e65405b2ff620b8dd4a",
+    "Inventory.AuthService/image-scan.json": "7bc19b573ae67c69011ef95a439d7b7bb233afd81b33bf299a26a0bfb0d385d2",
+    "Inventory.AuthService/image.cdx.json": "0f4881367f6a4332e2546dfbd43052c10b5b382cafd3e6e3635d2ba95d3b8f94",
+    "Inventory.DeviceService/image-scan.json": "a6a289a8c439a97d710e3dd340e6358ae14a234318f734a6d82a91abb6c7d0d4",
+    "Inventory.DeviceService/image.cdx.json": "5e3e06c949368cd065df00d5274e679aab80e0dfdb349d7e7e5ca887a40e8684",
+    "Inventory.Gateway/image-scan.json": "e0b2fa45c743c5c7885658a2c4813a448a497ee3d71225857a6216e0c800644f",
+    "Inventory.Gateway/image.cdx.json": "d100d1daddadd828788acecd0bf9a47c3e516a3dd5c3dc41c11695d936159f37",
+    "Inventory.RequestService/image-scan.json": "30d01f148ad238f0aaefe3dff4353cee69e5b35dd18a100689cf90c946c76c8c",
+    "Inventory.RequestService/image.cdx.json": "2ae786ddecc033e03742f9fdfbdfb23f1cc42605cf974262a4a8ffe94a9801b4",
+    "nuget/Inventory.AuditService/packages.lock.json": "ad9928e7b043858e393655d6db971e512080da90089e39bbe2ddef719690082d",
+    "nuget/Inventory.AuthService/packages.lock.json": "ad9928e7b043858e393655d6db971e512080da90089e39bbe2ddef719690082d",
+    "nuget/Inventory.DeviceService/packages.lock.json": "ad9928e7b043858e393655d6db971e512080da90089e39bbe2ddef719690082d",
+    "nuget/Inventory.Gateway/packages.lock.json": "c020d26e14dff6731982e83c2c781a344ac38329993d0c5078ea876569f9b462",
+    "nuget/Inventory.RequestService/packages.lock.json": "ad9928e7b043858e393655d6db971e512080da90089e39bbe2ddef719690082d",
+    "nuget/Inventory.Shared/packages.lock.json": "622becb3e9dbe47ddfd2869905447bcea07fda522d819723ad20ad956b822ee7",
+    "nuget/Inventory.Tests/packages.lock.json": "280f48b93b1bd8b0c4a1104bb992a504fa8368452aca93dbc20ca80c0bd6ba6b",
+    "sca.json": "837c6e3a836c361a729287ec82b4c9728ce2bca600377892247c226b99e681b3"
+  }
+}
