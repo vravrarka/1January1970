@@ -4,7 +4,7 @@
 [threat-model.md](../threat-model.md), требований [security-requirements.md](../security-requirements.md)
 и проектных решений [design-decision.md](../design-decision.md).
 
-Стек: **C# / .NET 9 (ASP.NET Core Minimal API)**, **PostgreSQL 17**, **Apache Kafka 3.8 (KRaft)**,
+Стек: **C# / .NET 10 LTS (ASP.NET Core Minimal API)**, **PostgreSQL 17**, **Apache Kafka 3.8 (KRaft)**,
 **YARP** (шлюз), **Docker Compose**.
 
 ## Архитектура
@@ -47,14 +47,21 @@ flowchart LR
 
 ## Запуск
 
-**Требования:** Docker Desktop или Docker Engine с Compose v2. Порты 8080 и 8443 на хосте должны быть свободны.
+**Требования:** Docker Desktop или Docker Engine с Compose v2 или новее. Для запуска через Docker локальный .NET SDK не нужен. Порты 8080 и 8443 на хосте должны быть свободны.
 
 ```bash
 cd application
-cp .env.example .env        # затем замените пароли и JWT_SIGNING_KEY
-docker compose up -d --build
+cp -n .env.example .env        # затем замените пароли и JWT_SIGNING_KEY
+docker compose up -d --build --wait
 docker compose ps           # все 7 контейнеров в состоянии running
 ```
+
+В Docker Desktop запуск скрипта из смонтированного каталога завершался ошибкой
+`Permission denied`. [Образ PostgreSQL](infra/postgres/Dockerfile) включает тот же
+скрипт с правами 0644. При пустом томе штатный entrypoint читает его через Bash.
+Существующий том повторно не инициализируется. Для чистой проверки выберите
+новое имя проекта через `export COMPOSE_PROJECT_NAME=inventory-s08-check`
+до запуска Compose и скриптов и убедитесь, что порты свободны.
 
 Первый запуск создаёт базы данных, администратора из `ADMIN_LOGIN` / `ADMIN_PASSWORD` и,
 при `SEED_DEMO_DATA=true`, демонстрационные данные: `teacher01`, `student01`, `student02`
@@ -85,14 +92,45 @@ docker compose cp gateway:/https/gateway.crt ./gateway.crt
 
 ## Автоматические проверки
 
+Для локальной сборки подходит стабильный SDK .NET 10.0 от 10.0.100.
+В каталоге `application` файл `global.json` выбирает самый новый доступный
+стабильный SDK 10.0 (`latestFeature`). В CI изолированно устанавливается
+и проверяется SDK 10.0.405.
+
+Для локального запуска приложения и тестов нужны **Microsoft.NETCore.App и
+Microsoft.AspNetCore.App 10.0.16 или новее в ветке 10.0** из-за
+[CVE-2026-128145](https://github.com/advisories/GHSA-jhxf-6qff-p2jg).
+`global.json` не задаёт версию Runtime. Проверьте обе среды в той же установке
+`dotnet`, где выбран SDK. Если там доступна только 10.0.15 или старше в ветке
+10.0, сначала обновите Runtime или выберите установку с исправлением.
+
+В образах закреплён ASP.NET Core 10.0.16. Для повторной загрузки метаданных
+базовых образов выполните `docker compose build --pull` перед запуском.
+
+Команды выполняются из `application`. Для сквозных проверок нужен отдельный
+тестовый стенд с `SEED_DEMO_DATA=true` и `KAFKA_ENABLED=true`. Дождитесь
+`healthy` у PostgreSQL и Kafka и ответа `Healthy` от `curl -kfsS https://localhost:8443/health`.
+Скрипты изменяют демонстрационные данные, второй останавливает и запускает Kafka.
+
 ```bash
-dotnet test InventorySystem.sln          # модульные тесты: правило SR-08, учебное время, форматы
+dotnet --version                         # стабильный SDK 10.0.xxx
+dotnet --list-runtimes                   # проверьте обе среды до запуска тестов
+dotnet restore InventorySystem.sln
+dotnet build InventorySystem.sln -c Release --no-restore
+dotnet test InventorySystem.sln -c Release --no-build
 bash scripts/smoke-test.sh               # сквозная проверка 3 сценариев и угроз через шлюз
 bash scripts/kafka-outage-test.sh        # SR-03: отказ и восстановление Kafka
 ```
 
-Скрипты рассчитаны на bash и curl (Git Bash на Windows или Linux) и читают пароли из `.env`.
-Сквозной проверке нужны демонстрационные данные.
+Ожидается ненулевое число выполненных тестов, без ошибок и пропусков.
+Оба скрипта используют Bash, curl и локальный `.env` и должны завершиться с кодом 0.
+При другом `HTTPS_PORT` замените порт в командах curl.
+
+[GitHub Actions](../.github/workflows/ci.yml) выполняет сборку и модульные тесты
+при push и pull request. В разделе Actions → S08 Build and test → Artifacts
+скачайте `s08-evidence-…` (срок хранения 30 дней). Сверьте `checked_commit`
+в `run-info.txt` с проверяемой версией и откройте TRX. Для PR это может быть
+временный коммит слияния. Сквозные проверки выполняются локально. [Результаты S08](../evidence/S08.md).
 
 > [!NOTE]
 > В Git Bash на Windows кириллица в аргументах curl искажается. Передавайте JSON с русским текстом

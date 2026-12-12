@@ -8,6 +8,8 @@
 | Минимальное функциональное ядро | Заполнен раздел 8 PROJECT.md: определены основные функции, которые должны быть реализованы в проекте | [PROJECT.md - раздел 8](./PROJECT.md#8-минимальное-функциональное-ядро); [commit](https://github.com/vravrarka/1January1970/commit/e03b5f61a9f8406d54f2dc43a20ce26fe47e2925) |
 | Стек и путь к первой работающей версии | Заполнен раздел 9 PROJECT.md: указан стек проекта и определён состав первой запускаемой версии | [PROJECT.md - раздел 9](./PROJECT.md#9-стек-и-путь-к-первой-работающей-версии); [commit](https://github.com/vravrarka/1January1970/commit/e03b5f61a9f8406d54f2dc43a20ce26fe47e2925) |
 | Модель угроз | Подготовлен threat-model.md: описаны угрозы T-*, их приоритеты, граница доверия и связанные требования безопасности | [threat-model.md](./threat-model.md); [PR](https://github.com/vravrarka/1January1970/commit/854695efe46e7c828baedf09d8d4b2c0cf2e82d3) |
+| S08. Сборка и тесты | Подготовлена сборка на .NET 10 LTS, закреплена исправленная версия Microsoft.Bcl.Cryptography 10.0.16. Локально выполнены 31 из 31 тестов. Подготовлен workflow с SHA и отчётом TRX. | [SDK](application/global.json), [зависимости](application/src/Inventory.Shared/Inventory.Shared.csproj), [CI](.github/workflows/ci.yml), [команды](application/README.md#автоматические-проверки) |
+| S08. Стенд и проверки SR-09, SR-03 | Исправлен первый запуск PostgreSQL, проверены четыре подключения. Для чужой заявки проверены причина отказа и отсутствие идентификаторов в ответе. Подтверждена доставка события после восстановления Kafka. | [PostgreSQL](application/infra/postgres/Dockerfile), [сценарий](application/scripts/smoke-test.sh), [результаты](evidence/S08.md) |
 
 ## M2
 
