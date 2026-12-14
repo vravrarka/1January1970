@@ -4,7 +4,7 @@
 [threat-model.md](../threat-model.md), требований [security-requirements.md](../security-requirements.md)
 и проектных решений [design-decision.md](../design-decision.md).
 
-Стек: **C# / .NET 9 (ASP.NET Core Minimal API)**, **PostgreSQL 17**, **Apache Kafka 3.8 (KRaft)**,
+Стек: **C# / .NET 10 LTS (ASP.NET Core Minimal API)**, **PostgreSQL 17**, **Apache Kafka 3.8 (KRaft)**,
 **YARP** (шлюз), **Docker Compose**.
 
 ## Архитектура
@@ -47,14 +47,21 @@ flowchart LR
 
 ## Запуск
 
-**Требования:** Docker Desktop или Docker Engine с Compose v2. Порты 8080 и 8443 на хосте должны быть свободны.
+**Требования:** Docker Desktop или Docker Engine с Compose v2 или новее. Для запуска через Docker локальный .NET SDK не нужен. Порты 8080 и 8443 на хосте должны быть свободны.
 
 ```bash
 cd application
-cp .env.example .env        # затем замените пароли и JWT_SIGNING_KEY
-docker compose up -d --build
+cp -n .env.example .env        # затем замените пароли и JWT_SIGNING_KEY
+docker compose up -d --build --wait
 docker compose ps           # все 7 контейнеров в состоянии running
 ```
+
+В Docker Desktop запуск скрипта из смонтированного каталога завершался ошибкой
+`Permission denied`. [Образ PostgreSQL](infra/postgres/Dockerfile) включает тот же
+скрипт с правами 0644. При пустом томе штатный entrypoint читает его через Bash.
+Существующий том повторно не инициализируется. Для чистой проверки выберите
+новое имя проекта через `export COMPOSE_PROJECT_NAME=inventory-s08-check`
+до запуска Compose и скриптов и убедитесь, что порты свободны.
 
 Первый запуск создаёт базы данных, администратора из `ADMIN_LOGIN` / `ADMIN_PASSWORD` и,
 при `SEED_DEMO_DATA=true`, демонстрационные данные: `teacher01`, `student01`, `student02`
@@ -85,14 +92,45 @@ docker compose cp gateway:/https/gateway.crt ./gateway.crt
 
 ## Автоматические проверки
 
+Для локальной сборки подходит стабильный SDK .NET 10.0 от 10.0.100.
+В каталоге `application` файл `global.json` выбирает самый новый доступный
+стабильный SDK 10.0 (`latestFeature`). В CI изолированно устанавливается
+и проверяется SDK 10.0.405.
+
+Для локального запуска приложения и тестов нужны **Microsoft.NETCore.App и
+Microsoft.AspNetCore.App 10.0.16 или новее в ветке 10.0** из-за
+[CVE-2026-128145](https://github.com/advisories/GHSA-jhxf-6qff-p2jg).
+`global.json` не задаёт версию Runtime. Проверьте обе среды в той же установке
+`dotnet`, где выбран SDK. Если там доступна только 10.0.15 или старше в ветке
+10.0, сначала обновите Runtime или выберите установку с исправлением.
+
+В образах закреплён ASP.NET Core 10.0.16. Для повторной загрузки метаданных
+базовых образов выполните `docker compose build --pull` перед запуском.
+
+Команды выполняются из `application`. Для сквозных проверок нужен отдельный
+тестовый стенд с `SEED_DEMO_DATA=true` и `KAFKA_ENABLED=true`. Дождитесь
+`healthy` у PostgreSQL и Kafka и ответа `Healthy` от `curl -kfsS https://localhost:8443/health`.
+Скрипты изменяют демонстрационные данные, второй останавливает и запускает Kafka.
+
 ```bash
-dotnet test InventorySystem.sln          # модульные тесты: правило SR-08, учебное время, форматы
+dotnet --version                         # стабильный SDK 10.0.xxx
+dotnet --list-runtimes                   # проверьте обе среды до запуска тестов
+dotnet restore InventorySystem.sln
+dotnet build InventorySystem.sln -c Release --no-restore
+dotnet test InventorySystem.sln -c Release --no-build
 bash scripts/smoke-test.sh               # сквозная проверка 3 сценариев и угроз через шлюз
 bash scripts/kafka-outage-test.sh        # SR-03: отказ и восстановление Kafka
 ```
 
-Скрипты рассчитаны на bash и curl (Git Bash на Windows или Linux) и читают пароли из `.env`.
-Сквозной проверке нужны демонстрационные данные.
+Ожидается ненулевое число выполненных тестов, без ошибок и пропусков.
+Оба скрипта используют Bash, curl и локальный `.env` и должны завершиться с кодом 0.
+При другом `HTTPS_PORT` замените порт в командах curl.
+
+[GitHub Actions](../.github/workflows/ci.yml) выполняет сборку и модульные тесты
+при push и pull request. В разделе Actions → S08 Build and test → Artifacts
+скачайте `s08-evidence-…` (срок хранения 30 дней). Сверьте `checked_commit`
+в `run-info.txt` с проверяемой версией и откройте TRX. Для PR это может быть
+временный коммит слияния. Сквозные проверки выполняются локально. [Результаты S08](../evidence/S08.md).
 
 > [!NOTE]
 > В Git Bash на Windows кириллица в аргументах curl искажается. Передавайте JSON с русским текстом
@@ -175,3 +213,60 @@ application/
 ├── tests/Inventory.Tests/      # xUnit
 └── scripts/                    # сквозные проверки на bash + curl
 ```
+
+## Статический анализ и поиск секретов
+
+Из корня полной копии Git с Docker и Python 3 выполните:
+
+```bash
+python3 security/scan.py "$(mktemp -d)/s09" --private
+```
+
+[Скрипт](../security/scan.py) печатает результаты проверок. Используйте новый каталог
+вне репозитория. С ключом `--private` рядом создаётся каталог с суффиксом
+`-private` для исходных JSON. Не публикуйте его, в отчётах возможны данные авторов.
+CI загружает только сокращённые отчёты и run.json в артефакт s09 на 30 дней.
+
+- Semgrep CE 1.175.0 применяет [четыре правила](../security/semgrep.yml) к C# в
+  application/src. Список сверяется с файлами на диске. Каталоги bin и obj содержат
+  результаты сборки, тесты находятся вне кода поставки. Анализ шаблонов SQL,
+  анонимного доступа, криптографии и JWT не отслеживает все потоки данных.
+- Gitleaks 8.30.1 со встроенными правилами и маскированием проверяет текущий каталог
+  и доступную историю всех ссылок, включая разницу с первым родителем слияний.
+  Проверяются также конфигурации, скрипты, тесты и workflow. Недоступные ссылки,
+  бинарные данные и нераспознаваемые форматы секретов остаются ограничениями.
+- Semgrep без --error возвращает 0 при успешном анализе с сигналами. Gitleaks
+  возвращает 10 при совпадениях, 0 при их отсутствии. Сигналы требуют разбора
+  в [реестре](../findings-register.md). Техническая ошибка или несоответствие
+  охвата прерывает задание. Для сверки истории нужен Git с --diff-merges.
+
+## S11. Зависимости и образы
+
+Из корня репозитория в Bash с Git, tar, Python 3.9+, SDK .NET 10.0.405,
+Docker с Linux-контейнерами, Trivy 0.76.2 и Syft 1.57.1 в PATH выполните:
+
+```bash
+out="$(mktemp -d)/s11"
+python3 security/s11.py "$out" && cat "$out/run.json"
+```
+
+[Скрипт](../security/s11.py) берёт `application/` из текущего коммита Git.
+Локальные правки в приложение не попадут. Нужен доступ к NuGet, реестрам
+образов и базе Trivy. Запуск сервисов, файл .env и пароли не нужны.
+
+- `nuget/` содержит полученные при restore файлы packages.lock.json всех семи
+  проектов, включая тесты. Trivy проверяет разрешённые версии прямых
+  и транзитивных зависимостей и пишет результат в `sca.json`.
+- Для каждого Dockerfile из `application/src` собирается конечный образ
+  с локальным тегом `inventory-s11/<проект в нижнем регистре>:<12 символов SHA>`.
+  Один и тот же архив docker save читают Syft (`image.cdx.json`, состав
+  в формате CycloneDX) и Trivy (`image-scan.json`, пакеты ОС и приложения).
+  PostgreSQL и Kafka в эту область не входят.
+- Признаки завершения — код 0, `complete: true` в `run.json`, семь графов
+  NuGet и пять пар отчётов. Сверяйте `config_id` с `Metadata.ImageID` Trivy
+  и `metadata.component.version` SBOM. Идентификатор Docker может отличаться
+  от хеша конфигурации. Платформа, обновления базового образа и базы Trivy
+  могут изменить результаты повторного запуска.
+- Код 0 допускает находки. Значимые сигналы разбираются в [реестре](../findings-register.md).
+  При технической ошибке задание завершается с ошибкой. [CI](../.github/workflows/ci.yml)
+  сохраняет доступные отчёты в артефакте `s11-<SHA>-<попытка>` на 30 дней.

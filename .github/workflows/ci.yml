@@ -1,0 +1,132 @@
+name: S08 Build and test
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: application
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Setup .NET
+        uses: actions/setup-dotnet@a98b56852c35b8e3190ac28c8c2271da59106c68 # v6.0.0
+        env:
+          DOTNET_INSTALL_DIR: ${{ runner.temp }}/dotnet-10
+        with:
+          dotnet-version: '10.0.405'
+
+      - name: Record checked version
+        shell: bash
+        run: |
+          test "$(dotnet --version)" = "10.0.405"
+          mkdir -p Evidence
+          {
+            echo "checked_commit=$(git rev-parse HEAD)"
+            echo "event_commit=$GITHUB_SHA"
+            echo "run_id=$GITHUB_RUN_ID"
+            echo "run_attempt=$GITHUB_RUN_ATTEMPT"
+            echo "event=$GITHUB_EVENT_NAME"
+            echo "sdk=$(dotnet --version)"
+          } > Evidence/run-info.txt
+          dotnet --info > Evidence/dotnet-info.txt
+
+      - name: Restore
+        run: dotnet restore InventorySystem.sln
+
+      - name: Build
+        run: dotnet build InventorySystem.sln --configuration Release --no-restore
+
+      - name: Test
+        run: >
+          dotnet test InventorySystem.sln --configuration Release --no-build --no-restore
+          --logger "trx;LogFileName=s08-tests.trx"
+          --results-directory TestResults
+
+      - name: Verify that tests ran
+        run: |
+          python3 - <<'PYTHON'
+          import xml.etree.ElementTree as ET
+          report = ET.parse("TestResults/s08-tests.trx")
+          counters = report.find(".//{*}Counters")
+          if counters is None or int(counters.get("executed", 0)) == 0:
+              raise SystemExit("No tests executed")
+          print(counters.attrib)
+          PYTHON
+
+      - name: Upload evidence
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: s08-evidence-${{ github.sha }}-${{ github.run_attempt }}
+          path: |
+            application/Evidence/
+            application/TestResults/
+          if-no-files-found: warn
+          retention-days: 30
+
+  security:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Semgrep and Gitleaks
+        run: python3 security/scan.py "$RUNNER_TEMP/s09"
+      - name: Upload S09 reports
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: s09-${{ github.sha }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/s09/
+          if-no-files-found: error
+          retention-days: 30
+
+  components:
+    name: S11 NuGet, CycloneDX and image scans
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-dotnet@a98b56852c35b8e3190ac28c8c2271da59106c68
+        env:
+          DOTNET_INSTALL_DIR: ${{ runner.temp }}/dotnet-10
+        with:
+          dotnet-version: '10.0.405'
+      - name: Install Trivy and Syft with verified checksums
+        working-directory: ${{ runner.temp }}
+        run: |
+          mkdir s11-tools
+          curl -fsSL --retry 3 https://github.com/aquasecurity/trivy/releases/download/v0.76.2/trivy_0.76.2_Linux-64bit.tar.gz -o trivy.tgz
+          curl -fsSL --retry 3 https://github.com/anchore/syft/releases/download/v1.57.1/syft_1.57.1_linux_amd64.tar.gz -o syft.tgz
+          echo "bc0fc726e017b8927a62b2d3531d7a84ee01769daf5c99ed866dced54089fdbf  trivy.tgz" | sha256sum --check
+          echo "bf52519eb57f675d47c07d43213cb6dff6449f3d6d1147ff6701ed91f44eef0c  syft.tgz" | sha256sum --check
+          tar -xzf trivy.tgz -C s11-tools trivy
+          tar -xzf syft.tgz -C s11-tools syft
+          echo "$RUNNER_TEMP/s11-tools" >> "$GITHUB_PATH"
+      - name: Scan resolved dependencies, build images and collect SBOMs and image reports
+        run: python3 security/s11.py "$RUNNER_TEMP/s11"
+      - name: Upload S11 reports
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: s11-${{ github.sha }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/s11/
+          if-no-files-found: error
+          retention-days: 30

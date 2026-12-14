@@ -1,0 +1,40 @@
+{
+  "commit": "b2d8d54aa007ea74972420508f3acdc0f67fd818",
+  "application_tree": "141c7993166e6bf6b85d71dee89776bb909a8c10",
+  "started": "2026-12-12T22:05:27.813625+00:00",
+  "scripts": {
+    "checks.py": "7f575b1a3750ce6847f29f7f97e5152cef61cb18e0a724a49bf76617f50aa1d1",
+    "run.py": "6b94389a2abfe94ca5187bb49486363eee152eaf43b1eb22d7f2af5d96c2eea8"
+  },
+  "docker": "29.0.1",
+  "compose": "2.40.3-desktop.1",
+  "complete": true,
+  "zap_image": "sha256:d0fa70b1d435b883ed66ab97f8b50a5406dc75e9fbaeef80a8884293c8f9437c",
+  "images": {
+    "audit-service": "sha256:8d31a3e5da10668010fe55191d65b0e64a8ba150cb6a4e3b8b61eb63b5c58775",
+    "auth-service": "sha256:036be1363d5b2bc7aea4d698a2b878d4bc793fb1e27514dfef033edfb7a38729",
+    "device-service": "sha256:00b90984726683b76887c09684fc5628820d15bf32ad21aea3588c176ad5fd4b",
+    "gateway": "sha256:911a5b19922d1046f656656b46452f7375324738ab1045fc467e6371425e4080",
+    "kafka": "sha256:22c4bea38875408e8f9fe52aca8e3a6ee67f9aa0090db59af99a2f6647558db5",
+    "postgres": "sha256:d77ab093c5e97b819c7186671ebe7d5899af05e12883507c4b975a3b0ac49c5a",
+    "request-service": "sha256:08a2c261f4b0f422017da6e37054d10948390517857d757c2490aecf1befaa45"
+  },
+  "gateway_backend_ip": "172.20.0.8",
+  "same_as_s11": [
+    "gateway",
+    "auth-service",
+    "device-service",
+    "request-service",
+    "audit-service"
+  ],
+  "internal_networks": [
+    "backend",
+    "frontend"
+  ],
+  "published_ports": [],
+  "sha256": {
+    "anon.json": "a8f039fa2853429f7db0ab3c4b7015e7b5c73da5d65805e727d2443c90f0f4b1",
+    "checks.json": "92a9d09bef1b6543af079c4833edd817678022c8aedfffa7faeb3a9b8d72afe2",
+    "auth.json": "90cee1ccb8c378be2150ccaacd06e61f37a467f4dbbf74b5a0562d08a2369f7b"
+  }
+}
